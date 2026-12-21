@@ -115,12 +115,12 @@ window.ER_DATA = {
   ],
 
   endings: [
-    { name: "Age of Fracture", th: "ยุคแห่งการแตกร้าว", how: "ฉากจบปกติ: ซ่อม Elden Ring ด้วย Great Runes ที่ได้มา หลังชนะบอสสุดท้าย" },
-    { name: "Age of Order", th: "ยุคแห่งระเบียบ", how: "ทำเควสต์ Brother Corhyn และ Goldmask จนจบ แล้วใช้ Mending Rune of Perfect Order" },
-    { name: "Age of the Stars", th: "ยุคแห่งดวงดาว", how: "ทำเควสต์ Ranni the Witch จนจบ แล้วเรียก Ranni ที่ฉากสุดท้าย" },
-    { name: "Lord of Frenzied Flame", th: "เจ้าแห่งเพลิงคลั่ง", how: "ไปที่ Three Fingers ใต้ Leyndell แล้วยอมรับ Frenzied Flame ก่อนเผา Erdtree" },
-    { name: "Age of Despair", th: "ยุคแห่งความสิ้นหวัง", how: "ทำเควสต์ Fia จนจบ แล้วใช้ Mending Rune of the Death-Prince" },
-    { name: "Blessing of Despair", th: "พรแห่งความสิ้นหวัง", how: "ทำเควสต์ Dung Eater จนจบ แล้วใช้ Mending Rune of the Fell Curse" }
+    { name: "Age of Fracture", th: "ยุคแห่งการแตกร้าว", how: "ไม่รับเพลิงคลั่ง — ที่ Fractured Marika เลือก Mend the Elden Ring โดยไม่ใช้ Mending Rune" },
+    { name: "Age of the Duskborn", th: "ยุคแห่งความสิ้นหวัง (Duskborn)", how: "จบเควส Fia ได้ Mending Rune of the Death-Prince — ไม่รับเพลิงคลั่ง แล้วใช้รูนนั้นที่ Fractured Marika" },
+    { name: "Age of Order", th: "ยุคแห่งระเบียบ", how: "จบเควส Goldmask และ Corhyn ได้ Mending Rune of Perfect Order — ไม่รับเพลิงคลั่ง แล้วใช้รูนนั้น" },
+    { name: "Blessing of Despair", th: "พรแห่งความสิ้นหวัง", how: "จบเควส Dung Eater (มอบ Seedbed Curse) ได้ Mending Rune of the Fell Curse — ไม่รับเพลิงคลั่ง แล้วใช้รูนนั้น" },
+    { name: "Lord of Frenzied Flame", th: "เจ้าแห่งเพลิงคลั่ง", how: "พบ Three Fingers ใต้ Leyndell — ที่ Fractured Marika เลือก Become the Lord of Frenzied Flame (ยกเลิกได้ด้วย Miquella's Needle ในลาน Placidusax)" },
+    { name: "Age of the Stars", th: "ยุคแห่งดวงดาว", how: "จบเควส Ranni และไม่มีเพลิงคลั่ง — หลัง Elden Beast ใช้สัญลักษณ์เรียกสีฟ้าของ Ranni แทนการแตะ Marika" }
   ],
 
   dlc: {

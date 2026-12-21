@@ -27,13 +27,16 @@ window.ER_DATA = Object.assign(window.ER_DATA || {}, {
       ]
     },
     {
-      id: "millicent", name: "Millicent", th: "มิลลิเซนต์", reward: "Millicent's Prosthesis (หากช่วยเธอ)",
+      id: "millicent", name: "Millicent", th: "มิลลิเซนต์", reward: "Unalloyed Gold Needle (หากช่วยเธอ)",
       steps: [
         "คุยกับ Gowry ที่ Gowry's Shack (เคลิด)",
-        "ล้ม Commander O'Neil ที่ Swamp of Aeonia รับ Unalloyed Gold Needle",
-        "มอบเข็มให้ Gowry แล้วนำไปให้ Millicent ที่ Church of the Plague",
-        "ตามรอยเธอและช่วยสู้ผ่านป้ายเรียกที่อัลทัส, Mt. Gelmir และยอดเขายักษ์",
-        "ที่ Elphael, Haligtree เลือกช่วยเธอสู้กับพี่น้อง (หรือเลือกฝั่งตรงข้าม)"
+        "ล้ม Commander O'Neil ที่ Swamp of Aeonia รับ Unalloyed Gold Needle แล้วมอบให้ Gowry (ได้ Sellia's Secret) — วาร์ปออกแล้วรับเข็มคืน",
+        "นำเข็มไปให้ Millicent ที่ Church of the Plague พักแล้วคุยให้หมด รับ Prosthesis-Wearer Heirloom",
+        "กลับ Gowry's Shack คุยกับ Millicent แล้วโหลดใหม่ — Gowry เริ่มขายเวท",
+        "Millicent ย้ายไปทางเหนือของ Lux Ruins (Altus) — มอบ Valkyrie's Prosthesis จาก Shaded Castle",
+        "Windmill Village: เรียกเธอช่วยสู้ Godskin Apostle แล้วคุยที่ Windmill Heights",
+        "Mountaintops: คุยกับเธอที่ Ancient Snow Valley Ruins",
+        "Elphael (Prayer Room): ล้ม Putrid Tree Spirit แล้วเลือกช่วยเธอ (หรือท้าสู้)"
       ]
     },
     {
