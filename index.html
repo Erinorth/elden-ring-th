@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>คู่มือ Elden Ring PS5 ภาษาไทย</title>
+  <meta name="description" content="คู่มือ Elden Ring ภาษาไทยสำหรับ PS5: อาชีพ อาวุธ ไอเทม ทาลิสแมน เวทมนตร์ เควส NPC บอส ฉากจบ และ Shadow of the Erdtree">
+  <meta name="theme-color" content="#0d0b08">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%2713%27 fill=%27none%27 stroke=%27%23d4b26a%27 stroke-width=%272%27/%3E%3Ccircle cx=%2720%27 cy=%2720%27 r=%278%27 fill=%27none%27 stroke=%27%23d4b26a%27 stroke-width=%271.5%27/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Thai:wght@500;700&family=IBM+Plex+Sans+Thai:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">ข้ามไปเนื้อหา</a>
+
+  <header class="hero">
+    <div class="hero-ring" aria-hidden="true"></div>
+    <p class="eyebrow">คู่มือแฟนเกม · PlayStation 5</p>
+    <h1>Elden Ring</h1>
+    <p class="hero-sub">Walkthrough 100% · Build ตัวละคร · อาวุธ ไอเทม เควส บอส และฉากจบ เป็นภาษาไทย</p>
+    <label class="search">
+      <span class="sr-only">ค้นหา</span>
+      <input id="search" type="search" placeholder="ค้นหา อาวุธ ไอเทม เควส บอส…" autocomplete="off">
+    </label>
+  </header>
+
+  <nav class="tabs" aria-label="หมวดหมู่">
+    <a href="#overview">ภาพรวม</a>
+    <a href="#walkthrough">Walkthrough</a>
+    <a href="#classes">อาชีพ</a>
+    <a href="#stats">ค่าสถานะ</a>
+    <a href="#builds">Build</a>
+    <a href="#weapons">อาวุธ</a>
+    <a href="#items">ไอเทม</a>
+    <a href="#talismans">ทาลิสแมน</a>
+    <a href="#spirits">Spirit Ash</a>
+    <a href="#spells">เวทมนตร์</a>
+    <a href="#quests">เควส NPC</a>
+    <a href="#regions">พื้นที่</a>
+    <a href="#bosses">บอส</a>
+    <a href="#endings">ฉากจบ</a>
+    <a href="#dlc">DLC</a>
+    <a href="#tips">เคล็ดลับ</a>
+    <a href="#ps5">PS5 &amp; ปุ่ม</a>
+  </nav>
+
+  <main id="main">
+    <section id="overview" class="block">
+      <h2>ภาพรวมเกม</h2>
+      <p class="lede" id="story"></p>
+      <dl class="facts" id="facts"></dl>
+    </section>
+
+    <section id="walkthrough" class="block">
+      <h2>Walkthrough 100%</h2>
+      <p class="note">เรียงตามลำดับที่แนะนำ ติ๊กทีละขั้น ระบบจำความคืบหน้าไว้ในเครื่องนี้ · <span class="legend"><i class="t-r">เส้นทาง</i><i class="t-b">บอส</i><i class="t-i">ไอเทม</i><i class="t-q">เควส</i><i class="t-w">ระวังพลาด</i></span></p>
+      <div class="progress walk-progress" aria-live="polite">
+        <div class="progress-bar"><span id="walk-bar"></span></div>
+        <p id="walk-count"></p>
+        <button type="button" class="link-btn" id="walk-reset">ล้างความคืบหน้า</button>
+      </div>
+      <div class="filters" id="walk-filters">
+        <button type="button" data-part="all" class="chip is-on">ทั้งหมด</button>
+        <button type="button" data-part="base" class="chip">เกมหลัก</button>
+        <button type="button" data-part="dlc" class="chip">DLC</button>
+        <button type="button" data-part="todo" class="chip">เฉพาะที่ยังไม่ทำ</button>
+      </div>
+      <div class="chapters" id="walk-list"></div>
+    </section>
+
+    <section id="classes" class="block">
+      <h2>อาชีพ (คลาสเริ่มต้น)</h2>
+      <p class="note">แตะอาชีพเพื่อดูค่าสถานะเริ่มต้น</p>
+      <div class="class-layout">
+        <div class="class-list" id="class-list" role="tablist" aria-label="อาชีพ"></div>
+        <div class="class-detail" id="class-detail" role="tabpanel" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="stats" class="block">
+      <h2>ค่าสถานะ 8 อย่าง</h2>
+      <div class="stats" id="stats-list"></div>
+    </section>
+
+    <section id="builds" class="block">
+      <h2>Build ตัวละคร</h2>
+      <p class="note">ค่าสถานะเป้าหมายที่เลเวล 150 · กด «ใช้ในตัววางแผน» เพื่อปรับเอง</p>
+      <div class="builds" id="build-list"></div>
+
+      <div class="planner" id="planner">
+        <h3>ตัววางแผนค่าสถานะ</h3>
+        <p class="note">เลือกคลาสและใส่ค่าที่ต้องการ ระบบคำนวณเลเวลจริงตามสูตรของเกม (เลเวล = ผลรวมค่าสถานะ − 79)</p>
+        <div class="planner-grid">
+          <label class="planner-class">คลาสเริ่มต้น <select id="plan-class"></select></label>
+          <div class="planner-stats" id="plan-stats"></div>
+        </div>
+        <div class="planner-out" aria-live="polite">
+          <p class="plan-level">เลเวลที่ต้องใช้ <b id="plan-level">–</b></p>
+          <p class="note" id="plan-best"></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="weapons" class="block">
+      <h2>อาวุธแนะนำ</h2>
+      <p class="note">ค่าที่ต้องใช้ STR / DEX / INT / FTH / ARC · ไม่ถึงค่ายังถือได้แต่ดาเมจลดมาก</p>
+      <div class="filters" id="weapon-filters"></div>
+      <div class="weapons" id="weapon-list"></div>
+    </section>
+
+    <section id="items" class="block">
+      <h2>ไอเทมสำคัญ</h2>
+      <div class="table-wrap"><table class="itable">
+        <thead><tr><th>ไอเทม</th><th>ได้จาก</th><th>ใช้ทำอะไร</th></tr></thead>
+        <tbody id="item-list"></tbody>
+      </table></div>
+    </section>
+
+    <section id="talismans" class="block">
+      <h2>ทาลิสแมนน่าใช้</h2>
+      <div class="grid-ps5" id="talisman-list"></div>
+    </section>
+
+    <section id="spirits" class="block">
+      <h2>Spirit Ash (วิญญาณช่วยสู้)</h2>
+      <div class="grid-ps5" id="spirit-list"></div>
+    </section>
+
+    <section id="spells" class="block">
+      <h2>เวทมนตร์</h2>
+      <div class="spell-cols">
+        <div><h3 class="col-title">Sorcery · ใช้ INT</h3><ul class="spells" id="sorcery-list"></ul></div>
+        <div><h3 class="col-title">Incantation · ใช้ FTH</h3><ul class="spells" id="incant-list"></ul></div>
+      </div>
+    </section>
+
+    <section id="quests" class="block">
+      <h2>เควส NPC</h2>
+      <p class="note warn">มีสปอยล์ · ติ๊กขั้นตอนที่ทำแล้ว ระบบจะจำไว้ในเครื่องนี้</p>
+      <div class="quests" id="quest-list"></div>
+    </section>
+
+    <section id="regions" class="block">
+      <h2>พื้นที่และเลเวลแนะนำ</h2>
+      <div class="filters" id="region-filters">
+        <button type="button" data-area="all" class="chip is-on">ทั้งหมด</button>
+        <button type="button" data-area="base" class="chip">เกมหลัก</button>
+        <button type="button" data-area="dlc" class="chip">DLC</button>
+      </div>
+      <ol class="regions" id="regions-list"></ol>
+    </section>
+
+    <section id="bosses" class="block">
+      <h2>บอสและตัวติดตามความคืบหน้า</h2>
+      <div class="progress" aria-live="polite">
+        <div class="progress-bar"><span id="boss-bar"></span></div>
+        <p id="boss-count"></p>
+        <button type="button" class="link-btn" id="boss-reset">ล้างความคืบหน้า</button>
+      </div>
+      <div class="filters" id="boss-filters">
+        <button type="button" data-tag="all" class="chip is-on">ทั้งหมด</button>
+        <button type="button" data-tag="shard" class="chip">Shardbearer</button>
+        <button type="button" data-tag="main" class="chip">เส้นเรื่องหลัก</button>
+        <button type="button" data-tag="optional" class="chip">บอสลับ</button>
+        <button type="button" data-tag="dlc" class="chip">DLC</button>
+      </div>
+      <ul class="bosses" id="boss-list"></ul>
+      <p class="note">ติ๊กไว้จะจำในเบราว์เซอร์เครื่องนี้</p>
+    </section>
+
+    <section id="endings" class="block">
+      <h2>ฉากจบทั้ง 6 แบบ</h2>
+      <p class="note warn">มีสปอยล์เนื้อเรื่อง แตะเพื่อเปิดอ่าน</p>
+      <div class="endings" id="endings-list"></div>
+    </section>
+
+    <section id="dlc" class="block">
+      <h2>Shadow of the Erdtree</h2>
+      <ul class="dlc" id="dlc-list"></ul>
+      <div class="related" id="related-list"></div>
+    </section>
+
+    <section id="tips" class="block">
+      <h2>เคล็ดลับสำหรับมือใหม่</h2>
+      <ol class="tips" id="tips-list"></ol>
+    </section>
+
+    <section id="ps5" class="block">
+      <h2>ฟีเจอร์บน PS5</h2>
+      <div class="grid-ps5" id="ps5-list"></div>
+    </section>
+
+    <section id="controls" class="block">
+      <h2>ปุ่มควบคุม DualSense</h2>
+      <p class="note">ค่าเริ่มต้นของเกม เปลี่ยนได้ที่ System › Controls</p>
+      <ul class="controls" id="controls-list"></ul>
+    </section>
+
+    <p class="empty" id="no-results" hidden>ไม่พบผลลัพธ์ที่ตรงกับคำค้นหา</p>
+  </main>
+
+  <footer class="foot">
+    <p>เว็บไซต์แฟนเกมที่ไม่เป็นทางการ ไม่มีส่วนเกี่ยวข้องกับ FromSoftware, Bandai Namco หรือ Sony Interactive Entertainment</p>
+    <p>ELDEN RING™ เป็นเครื่องหมายการค้าของเจ้าของ ข้อมูลอ้างอิงเวอร์ชันล่าสุดของเกม อาจเปลี่ยนตามแพตช์</p>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/data-gear.js"></script>
+  <script src="js/data-quests.js"></script>
+  <script src="js/data-walk-base.js"></script>
+  <script src="js/data-walk-dlc.js"></script>
+  <script src="js/data-builds.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/features.js"></script>
+</body>
+</html>
