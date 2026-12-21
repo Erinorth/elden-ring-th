@@ -97,6 +97,39 @@ window.ER_DATA = Object.assign(window.ER_DATA || {}, {
         "Bellum Church: มอบ Fingerprint Grape (จาก Festering Fingerprint Vyke)",
         "Frenzied Flame Proscription: หลังรับเพลิงคลั่งคุยกับเธอจนหมด ได้ Frenzied Flame Seal"
       ]
+    },
+    {
+      id: "leda", name: "Needle Knight Leda (DLC)", th: "อัศวินเข็ม เลดา", reward: "Lacerating/Retaliatory Crossed-Tree หรือ Leda's Rune",
+      steps: [
+        "คุยกับ Leda ข้างรังไหมของ Miquella หลังล้ม Mohg",
+        "พบเธอที่ Highroad Cross (Scadu Altus) คุยจนหมด",
+        "ทำลาย Great Rune ของ Miquella (เข้า Shadow Keep หรือข้ามสะพานตะวันออกของ Bonny Village ไปเหนือ) แล้วกลับไปคุย",
+        "Shadow Keep หน้าเรือไฟไหม้: เลือกช่วย Leda (ฆ่า Hornsent) หรือช่วย Hornsent",
+        "ถ้าช่วย Leda: เธอตามล่า Ansbach ต่อที่ Storehouse First Floor — เลือกข้างอีกครั้ง",
+        "Enir-Ilim: การต่อสู้ของพวกพ้อง ได้ Leda's Sword และ Leda's Armor"
+      ]
+    },
+    {
+      id: "hornsent", name: "Hornsent (DLC)", th: "ฮอร์นเซนต์", reward: "Falx + ชุด Hornsent หรือ Ash of War: Swift Slash",
+      steps: [
+        "คุยกับ Hornsent ที่ Three-Path Cross รับ Cross Map",
+        "พบเขาที่ Highroad Cross รับ New Cross Map",
+        "ทำลาย Great Rune ของ Miquella แล้วคุยอีกครั้ง — เขาไป Shadow Keep",
+        "เลือกข้างที่สัญลักษณ์เรียกหน้าเรือไฟไหม้ใน Shadow Keep (ก่อนเข้าห้อง Messmer)",
+        "เรียกเขาช่วยสู้ Messmer (ไม่บังคับ) — ถ้าเรียก เขาจะบุกที่ Ancient Ruins of Rauh",
+        "มอบ Scorpion Stew จาก Hornsent Grandam ได้ Furnace Visage ×3"
+      ]
+    },
+    {
+      id: "ansbach", name: "Sir Ansbach (DLC)", th: "เซอร์ แอนสบาค", reward: "Obsidian Lamina + Furious Blade of Ansbach",
+      steps: [
+        "คุยกับ Ansbach ที่ Main Gate Cross",
+        "หา Miquella's Cross ที่ Belurat และ Scaduview หรือ Cerulean Coast แล้วรายงาน",
+        "ทำลาย Great Rune ของ Miquella แล้วคุย — เขาย้ายไป Shadow Keep",
+        "Storehouse First Floor: คุยกับ Freyja (ชั้น 7) ก่อน แล้วมอบ Secret Rite Scroll ให้ Ansbach รับ Letter for Freyja",
+        "ถ้า Leda ตามล่าเขา เลือกช่วย Ansbach เพื่อให้เขารอด",
+        "Enir-Ilim: เรียกเขาช่วยสู้ Promised Consort Radahn แล้วรับของที่เขาทิ้งไว้หลังจบ"
+      ]
     }
   ]
 });

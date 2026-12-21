@@ -128,6 +128,7 @@ window.ER_DATA = {
       "วางจำหน่าย 21 มิถุนายน 2024 บน PS5/PS4/Xbox/PC",
       "ต้องชนะ Starscourge Radahn และ Mohg, Lord of Blood ก่อน แล้วแตะมือที่รังไหมใน Mohgwyn Palace",
       "ระบบเลเวลแยกด้วย Scadutree Fragment (เพิ่มพลังโจมตี/ป้องกัน) และ Revered Spirit Ash (สำหรับ Spirit Ash และ Torrent)",
+      "Walkthrough DLC 11 บทอยู่ในหัวข้อ Walkthrough (กดตัวกรอง DLC)",
       "อาวุธประเภทใหม่: Great Katana, Light Greatsword, Backhand Blade, Perfume Bottle, Beast Claw, Throwing Blade, Hand-to-Hand Arts ฯลฯ",
       "เนื้อเรื่องตามรอย Miquella สู่ดินแดนแห่งเงา (Land of Shadow)"
     ]
