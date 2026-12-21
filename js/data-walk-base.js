@@ -1,52 +1,14 @@
 /* Walkthrough เกมหลัก — เรียงตามลำดับที่แนะนำ
    type: r = เส้นทาง/Site of Grace, b = บอส, i = ไอเทม, q = เควส NPC, w = ระวังพลาด (missable) */
+/* บทลิมเกรฟอยู่ใน data-walk-limgrave.js (โหลดก่อนไฟล์นี้) */
 window.ER_DATA = Object.assign(window.ER_DATA || {}, {
-  walkthrough: [
-    {
-      id: "c01", title: "บทนำ: สุสานร้างและลิมเกรฟตะวันตก", lv: "1–15", part: "base",
-      steps: [
-        { t: "r", s: "Stranded Graveyard: แพ้ Grafted Scion ตามเนื้อเรื่อง (ชนะได้แต่ไม่จำเป็น)" },
-        { t: "r", s: "ลงไปที่ Cave of Knowledge เพื่อเรียนการเล่นพื้นฐาน (ไม่บังคับ แต่มีไอเทม)" },
-        { t: "b", s: "Soldier of Godrick — บอสฝึกหัดท้าย Cave of Knowledge" },
-        { t: "r", s: "ออกมาที่ First Step แล้วคุยกับ White Mask Varré" },
-        { t: "r", s: "Church of Elleh: ซื้อ Crafting Kit และ Torch จาก Merchant Kalé" },
-        { t: "w", s: "อย่าเพิ่งสู้ Tree Sentinel หน้าโบสถ์ กลับมาตอนเลเวล 20+ จะได้ Golden Halberd" },
-        { t: "i", s: "พัก Site of Grace ครบ 3 จุด (เช่น Church of Elleh, Gatefront) Melina จะมอบ Spectral Steed Whistle (ม้า Torrent)" },
-        { t: "i", s: "Gatefront Ruins: หีบชั้นใต้ดิน ได้ Whetstone Knife และ Ash of War: Storm Stomp" },
-        { t: "i", s: "กลับไป Church of Elleh ตอนกลางคืน พบ Renna รับ Spirit Calling Bell + Lone Wolf Ashes" },
-        { t: "b", s: "Flying Dragon Agheel ที่ Agheel Lake (ไม่บังคับ — ขี่ม้าสู้ได้ง่ายกว่า)" },
-        { t: "b", s: "Tree Sentinel (กลับมาทีหลัง) ได้ Golden Halberd" },
-        { t: "b", s: "Night's Cavalry บนสะพานใกล้ Agheel Lake ตอนกลางคืน" }
-      ]
-    },
-    {
-      id: "c02", title: "ลิมเกรฟตะวันออกและดันเจี้ยนรอบ ๆ", lv: "10–25", part: "base",
-      steps: [
-        { t: "i", s: "Third Church of Marika: Flask of Wondrous Physick และ Crimson Tear Scarab" },
-        { t: "b", s: "Fort Haight: Bloodhound Knight — ยอดป้อมได้ Dectus Medallion (Left)" },
-        { t: "q", s: "Mistwood: ได้ยินเสียงหอนของ Blaidd แล้วตามไปพบเขาที่ Mistwood Ruins" },
-        { t: "b", s: "Forlorn Hound Evergaol: Bloodhound Knight Darriwil (ร่วมกับ Blaidd) ได้ Bloodhound's Fang" },
-        { t: "r", s: "Siofra River Well ใน Mistwood — ทางลงโลกใต้ดิน (กลับมาทีหลังได้)" },
-        { t: "b", s: "Groveside Cave: Beastman of Farum Azula" },
-        { t: "b", s: "Coastal Cave: Demi-Human Chiefs (2 ตัว)" },
-        { t: "b", s: "Murkwater Cave: Patches (ยอมแพ้ได้ เลือกไม่ฆ่าเพื่อให้เขาเป็นพ่อค้า)" },
-        { t: "b", s: "Limgrave Tunnels: Stonedigger Troll" },
-        { t: "b", s: "Stormfoot Catacombs: Erdtree Burial Watchdog" },
-        { t: "b", s: "Murkwater Catacombs: Grave Warden Duelist" },
-        { t: "b", s: "Deathtouched Catacombs: Black Knife Assassin ได้ Assassin's Crimson Dagger (และ Uchigatana ในสุสาน)" },
-        { t: "b", s: "Summonwater Village: Tibia Mariner" },
-        { t: "q", s: "Waypoint Ruins: ล้ม Mad Pumpkin Head ชั้นใต้ดิน พบ Sorceress Sellen" },
-        { t: "b", s: "Warmaster's Shack ตอนกลางคืน: Bell Bearing Hunter" },
-        { t: "b", s: "Stormhill ตอนกลางคืน: Deathbird ใกล้ Warmaster's Shack" },
-        { t: "b", s: "Stormhill Evergaol: Crucible Knight (ยาก กลับมาทีหลังได้)" },
-        { t: "i", s: "Stormhill Shack: คุยกับ Roderika รับ Jellyfish Ashes" },
-        { t: "b", s: "Erdtree Avatar ที่ Minor Erdtree ทางตะวันตกเฉียงใต้ของลิมเกรฟ" }
-      ]
-    },
+  walkthrough: (window.ER_DATA.walkLimgrave || []).concat([
     {
       id: "c03", title: "คาบสมุทรร่ำไห้ (Weeping Peninsula)", lv: "15–35", part: "base",
       steps: [
-        { t: "r", s: "ข้าม Bridge of Sacrifice ทางใต้ของลิมเกรฟ" },
+        { t: "r", s: "ข้าม Bridge of Sacrifice ทางใต้ของลิมเกรฟ", d: "ระวังทหารยิงปืนใหญ่บนสะพาน" },
+        { t: "i", s: "Bridge of Sacrifice: Stonesword Key", d: "ศพกลางสะพาน" },
+        { t: "q", s: "พบ Irina ทางใต้ของสะพาน รับ Irina's Letter", d: "นำจดหมายไปให้พ่อของเธอที่ Castle Morne" },
         { t: "i", s: "Church of Pilgrimage: Sacred Tear" },
         { t: "b", s: "Tombsward Catacombs: Cemetery Shade" },
         { t: "b", s: "Impaler's Catacombs: Erdtree Burial Watchdog" },
@@ -71,7 +33,9 @@ window.ER_DATA = Object.assign(window.ER_DATA || {}, {
         { t: "r", s: "ไป Roundtable Hold (วาร์ปผ่านแผนที่) พบ Two Fingers, Enia, Hewg ช่างตีเหล็ก, Fia, D, Rogier" },
         { t: "w", s: "คุยกับ Rogier ที่ Roundtable Hold ให้ครบก่อนเขาเสียชีวิต (เควสของเขาเชื่อมกับ Ranni)" },
         { t: "i", s: "Divine Tower of Limgrave (ผ่านกำแพงด้านหลัง Stormveil): เปิดพลัง Godrick's Great Rune" },
-        { t: "b", s: "Fringefolk Hero's Grave (Stormhill ต้องผ่านเส้นทางรถม้า): Ulcerated Tree Spirit — ได้ Erdtree's Favor" }
+        { t: "i", s: "Boltdrake Talisman", d: "ศพบนบันไดที่ขึ้นไปทาง Divine Tower of Limgrave ก่อนถึงสะพาน" },
+        { t: "i", s: "Ash-of-War Scarab (หมวก)", d: "กระโดดลงหลังขอบสะพานก่อนถึง Waygate" },
+        { t: "i", s: "Golem Greatbow (สุ่มดรอป)", d: "จาก Golem ยิงธนูยักษ์บนสะพาน Divine Tower" }
       ]
     },
     {
@@ -214,5 +178,5 @@ window.ER_DATA = Object.assign(window.ER_DATA || {}, {
         { t: "w", s: "เลือกฉากจบ แล้วเกมจะเข้าสู่ NG+ ทันที — ฉากจบอื่นใช้การโหลดเซฟสำรองก่อนบอสสุดท้าย" }
       ]
     }
-  ]
+  ])
 });

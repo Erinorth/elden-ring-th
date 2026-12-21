@@ -68,7 +68,10 @@
           el("label", {}, [
             box,
             el("span", { class: "step-type", text: TYPE_LABEL[st.t] }),
-            el("span", { class: "step-text", text: st.s })
+            el("span", { class: "step-text" }, [
+              document.createTextNode(st.s),
+              st.d ? el("small", { class: "step-detail", text: st.d }) : null
+            ])
           ])
         ]);
       });

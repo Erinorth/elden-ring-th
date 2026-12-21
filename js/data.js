@@ -91,6 +91,7 @@ window.ER_DATA = {
   ],
 
   bosses: [
+    { id: "margit", name: "Margit, the Fell Omen", th: "มาร์กิต ลางร้ายผู้ดุร้าย", where: "Stormhill (หน้า Stormveil Castle)", tag: "main", tip: "ซื้อ Margit's Shackle จาก Patches เพื่อตรึงเขาชั่วคราว เรียก Spirit Ash ช่วย ได้ Talisman Pouch" },
     { id: "godrick", name: "Godrick the Grafted", th: "กอดริกผู้ต่อกิ่ง", where: "Stormveil Castle", tag: "shard", tip: "เรียก Spirit Ash ช่วย หลบเข้าหาเขาไม่ใช่ถอยหนี เฟส 2 ระวังไฟจากหัวมังกร" },
     { id: "rennala", name: "Rennala, Queen of the Full Moon", th: "เรนนาลา ราชินีจันทร์เต็มดวง", where: "Raya Lucaria Academy", tag: "shard", tip: "เฟสแรกตีนักเรียนที่เรืองแสงทองเพื่อทำลายโล่ เฟส 2 วิ่งเข้าหาใกล้ ๆ" },
     { id: "radahn", name: "Starscourge Radahn", th: "เรดาห์น ผู้สยบดวงดาว", where: "Redmane Castle, Caelid", tag: "shard", tip: "ใช้ Torrent และเรียก NPC จากป้ายเรียกรอบสนาม ระวังท่าดิ่งจากฟ้าในเฟส 2" },

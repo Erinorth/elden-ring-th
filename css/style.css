@@ -436,3 +436,5 @@ main { counter-reset: sec; }
 .plan-level { font-size: 1.1rem; margin: 0; }
 .plan-level b { font: 700 2.2rem var(--serif); color: var(--gold-hi); margin-left: 0.5rem; vertical-align: middle; }
 .planner-out .note { margin: 0.25rem 0 0; }
+.step-detail { display: block; color: var(--muted); font-size: 0.85rem; line-height: 1.55; margin-top: 0.1rem; }
+.foot a { color: var(--gold); }

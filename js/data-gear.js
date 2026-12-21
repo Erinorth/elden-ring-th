@@ -2,7 +2,7 @@
 window.ER_DATA = Object.assign(window.ER_DATA || {}, {
   /* req = [STR, DEX, INT, FTH, ARC] */
   weapons: [
-    { name: "Uchigatana", th: "อุจิกาทานะ", type: "katana", req: [11, 15, 0, 0, 0], where: "คลาส Samurai เริ่มต้น / Deathtouched Catacombs (ลิมเกรฟ)", note: "ติดสถานะเลือดไหล ใช้ได้ทั้งเกม" },
+    { name: "Uchigatana", th: "อุจิกาทานะ", type: "katana", req: [11, 15, 0, 0, 0], where: "คลาส Samurai เริ่มต้น / ศพแขวนใน Deathtouched Catacombs (Stormhill)", note: "ติดสถานะเลือดไหล ใช้ได้ทั้งเกม" },
     { name: "Rivers of Blood", th: "สายธารโลหิต", type: "katana", req: [12, 18, 0, 0, 20], where: "ล้ม Bloody Finger Okina ที่ Church of Repose (ยอดเขายักษ์)", note: "สกิล Corpse Piler ฟันเลือดไหลรัว ๆ" },
     { name: "Moonveil", th: "มูนเวล", type: "katana", req: [12, 18, 23, 0, 0], where: "ล้ม Magma Wyrm ใน Gael Tunnel (เคลิด)", note: "ดาบสาย INT/DEX สกิลปล่อยคลื่นแสงจันทร์" },
     { name: "Nagakiba", th: "นากาคิบะ", type: "katana", req: [18, 22, 0, 0, 0], where: "จากเควส Bloody Finger Hunter Yura", note: "ระยะยาวที่สุดในกลุ่ม Katana" },
@@ -13,7 +13,7 @@ window.ER_DATA = Object.assign(window.ER_DATA || {}, {
     { name: "Sword of Night and Flame", th: "ดาบรัตติกาลและเพลิง", type: "sword", req: [12, 12, 24, 24, 0], where: "หีบใน Caria Manor (ลิวร์เนีย)", note: "สกิลยิงลำแสงเวท/พ่นไฟ สำหรับสาย INT+FTH" },
     { name: "Dark Moon Greatsword", th: "ดาบจันทร์ทมิฬ", type: "sword", req: [16, 11, 38, 0, 0], where: "รางวัลเควส Ranni the Witch", note: "ดาบธาตุน้ำแข็งสาย INT ระดับตำนาน" },
     { name: "Reduvia", th: "รีดูเวีย", type: "dagger", req: [5, 13, 0, 0, 13], where: "ล้ม Bloody Finger Nerijus ที่บุกเข้ามาใกล้ Murkwater Cave (ลิมเกรฟ)", note: "มีดสั้นยิงคลื่นเลือด" },
-    { name: "Golden Halberd", th: "ง้าวทองคำ", type: "polearm", req: [30, 14, 0, 12, 0], where: "ล้ม Tree Sentinel หน้า Church of Elleh (ลิมเกรฟ)", note: "ระยะไกล สกิล Golden Vow เพิ่มพลังโจมตี" },
+    { name: "Golden Halberd", th: "ง้าวทองคำ", type: "polearm", req: [30, 14, 0, 12, 0], where: "ล้ม Tree Sentinel บนถนนไป Church of Elleh (ลิมเกรฟ)", note: "ระยะไกล สกิล Golden Vow เพิ่มพลังโจมตี" },
     { name: "Blasphemous Blade", th: "ดาบหมิ่นศักดิ์สิทธิ์", type: "remembrance", req: [22, 15, 0, 21, 0], where: "แลก Remembrance of the Blasphemous (Rykard) กับ Enia", note: "สกิลดูดเลือดคืนเมื่อโจมตีโดน" },
     { name: "Starscourge Greatsword", th: "ดาบคู่ผู้สยบดวงดาว", type: "remembrance", req: [38, 12, 15, 0, 0], where: "แลก Remembrance of the Starscourge (Radahn)", note: "ดาบคู่แรงโน้มถ่วง" },
     { name: "Hand of Malenia", th: "หัตถ์มาเลเนีย", type: "remembrance", req: [16, 48, 0, 0, 0], where: "แลก Remembrance of the Rot Goddess (Malenia)", note: "ได้ท่า Waterfowl Dance" },
@@ -47,9 +47,9 @@ window.ER_DATA = Object.assign(window.ER_DATA || {}, {
   ],
 
   talismans: [
-    { name: "Erdtree's Favor", th: "พรแห่งต้นเอิร์ด", where: "Fringefolk Hero's Grave (Stormhill)", effect: "เพิ่ม HP, Stamina และน้ำหนักแบก" },
+    { name: "Erdtree's Favor", th: "พรแห่งต้นเอิร์ด", where: "Fringefolk Hero's Grave (ประตูหมอกใน Stranded Graveyard)", effect: "เพิ่ม HP, Stamina และน้ำหนักแบก" },
     { name: "Radagon's Soreseal", th: "ตราแผลราดากอน", where: "Fort Faroth (เคลิด)", effect: "+5 Vigor/Endurance/STR/DEX แต่รับดาเมจมากขึ้น" },
-    { name: "Green Turtle Talisman", th: "ทาลิสแมนเต่าเขียว", where: "Summonwater Village (ลิมเกรฟ)", effect: "ฟื้น Stamina เร็วขึ้น" },
+    { name: "Green Turtle Talisman", th: "ทาลิสแมนเต่าเขียว", where: "ห้องใต้ดินหลังรูปปั้น Imp ชาน Summonwater Village (ลิมเกรฟ)", effect: "ฟื้น Stamina เร็วขึ้น" },
     { name: "Shard of Alexander", th: "เศษของอเล็กซานเดอร์", where: "รางวัลเควส Iron Fist Alexander", effect: "เพิ่มดาเมจสกิลอาวุธ" }
   ],
 
