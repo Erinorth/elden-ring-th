@@ -2,7 +2,7 @@
    type: r = เส้นทาง/Site of Grace, b = บอส, i = ไอเทม, q = เควส NPC, w = ระวังพลาด (missable) */
 /* บทลิมเกรฟ คาบสมุทรร่ำไห้ และ Stormveil อยู่ในไฟล์แยก (โหลดก่อนไฟล์นี้) */
 window.ER_DATA = Object.assign(window.ER_DATA || {}, {
-  walkthrough: (window.ER_DATA.walkLimgrave || []).concat(window.ER_DATA.walkWeepStorm || [], window.ER_DATA.walkLiurnia || [], window.ER_DATA.walkCaelid || [], [
+  walkthrough: (window.ER_DATA.walkLimgrave || []).concat(window.ER_DATA.walkWeepStorm || [], window.ER_DATA.walkLiurnia || [], window.ER_DATA.walkCaelid || [], window.ER_DATA.walkAltus || [], [
     {
       id: "c08", title: "โลกใต้ดิน: Siofra, Nokron, Ainsel, Lake of Rot", lv: "50–90", part: "base",
       steps: [
@@ -18,24 +18,6 @@ window.ER_DATA = Object.assign(window.ER_DATA || {}, {
         { t: "b", s: "Lake of Rot: Astel, Naturalborn of the Void (เควส Ranni)" },
         { t: "b", s: "Deeproot Depths: Crucible Knight Siluria" },
         { t: "b", s: "Deeproot Depths: Fia's Champions (เควส Fia)" }
-      ]
-    },
-    {
-      id: "c09", title: "ที่ราบสูงอัลทัสและภูเขาไฟเกลเมียร์", lv: "60–90", part: "base",
-      steps: [
-        { t: "r", s: "ขึ้น Grand Lift of Dectus สู่ Altus Plateau" },
-        { t: "b", s: "Ancient Dragon Lansseax ทางเหนือของ Altus (สู้ 2 รอบ)" },
-        { t: "b", s: "Windmill Village: Godskin Apostle (Dominula)" },
-        { t: "b", s: "Shaded Castle: Elemer of the Briar" },
-        { t: "b", s: "Wyndham Catacombs: Erdtree Burial Watchdog" },
-        { t: "b", s: "Sainted Hero's Grave: Ancient Hero of Zamor" },
-        { t: "q", s: "Altus: พบ Goldmask และ Corhyn บนสะพาน (เควส Age of Order)" },
-        { t: "r", s: "Mt. Gelmir: Volcano Manor คุยกับ Tanith รับภารกิจลอบสังหาร" },
-        { t: "b", s: "Volcano Manor: Abductor Virgins (ยอมให้จับลงไปก็ได้)" },
-        { t: "b", s: "Temple of Eiglay: Godskin Noble" },
-        { t: "b", s: "Rykard, Lord of Blasphemy — ใช้ Serpent-Hunter" },
-        { t: "b", s: "Mt. Gelmir: Full-Grown Fallingstar Beast, Demi-Human Queen Maggie, Magma Wyrm" },
-        { t: "q", s: "Hermit Village (Mt. Gelmir): ร่างของ Primeval Sorcerer Azur ได้ Comet Azur" }
       ]
     },
     {
