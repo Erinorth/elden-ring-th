@@ -2,26 +2,7 @@
    type: r = เส้นทาง/Site of Grace, b = บอส, i = ไอเทม, q = เควส NPC, w = ระวังพลาด (missable) */
 /* บทลิมเกรฟ คาบสมุทรร่ำไห้ และ Stormveil อยู่ในไฟล์แยก (โหลดก่อนไฟล์นี้) */
 window.ER_DATA = Object.assign(window.ER_DATA || {}, {
-  walkthrough: (window.ER_DATA.walkLimgrave || []).concat(window.ER_DATA.walkWeepStorm || [], window.ER_DATA.walkLiurnia || [], [
-    {
-      id: "c07", title: "เคลิดและดรากอนแบร์โรว์", lv: "45–75", part: "base",
-      steps: [
-        { t: "i", s: "Fort Gael: Flame, Grant Me Strength" },
-        { t: "b", s: "Gael Tunnel: Magma Wyrm ได้ Moonveil" },
-        { t: "i", s: "Street of Sages Ruins: Meteorite Staff + Rock Sling" },
-        { t: "b", s: "Swamp of Aeonia: Commander O'Neil ได้ Unalloyed Gold Needle (เควส Millicent)" },
-        { t: "q", s: "Gowry's Shack: เริ่มเควส Millicent แล้วมอบเข็มให้ Gowry" },
-        { t: "i", s: "Cathedral of Dragon Communion: แลก Dragon Heart เป็นเวทมังกร (Dragonfire ฯลฯ)" },
-        { t: "b", s: "Decaying Ekzykes (มังกรเน่า) ทางตะวันออกของเคลิด" },
-        { t: "b", s: "Sellia, Town of Sorcery: ดับไฟ 3 จุดเพื่อเปิดประตู — Nox Swordstress & Monk" },
-        { t: "i", s: "Sellia Hideaway: Lusat's Glintstone Staff" },
-        { t: "i", s: "Fort Faroth (Dragonbarrow): Dectus Medallion (Right) + Radagon's Soreseal" },
-        { t: "b", s: "Bestial Sanctum: พบ Gurranq แลก Deathroot เป็นรางวัล" },
-        { t: "b", s: "Divine Tower of Caelid: Godskin Apostle ได้ Godslayer's Greatsword (สำหรับ 100%)" },
-        { t: "b", s: "Redmane Castle: Starscourge Radahn (เทศกาลรบ) — ใช้ NPC จากป้ายเรียก" },
-        { t: "w", s: "หลังล้ม Radahn ดาวจะตกที่ Mistwood (ลิมเกรฟ) เปิดหลุมลงไป Nokron" }
-      ]
-    },
+  walkthrough: (window.ER_DATA.walkLimgrave || []).concat(window.ER_DATA.walkWeepStorm || [], window.ER_DATA.walkLiurnia || [], window.ER_DATA.walkCaelid || [], [
     {
       id: "c08", title: "โลกใต้ดิน: Siofra, Nokron, Ainsel, Lake of Rot", lv: "50–90", part: "base",
       steps: [

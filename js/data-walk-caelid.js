@@ -1,0 +1,121 @@
+/* Walkthrough เคลิด + ดรากอนแบร์โรว์ (อ้างอิง Fextralife wiki, ธ.ค. 2026)
+   ไม่รวมวัตถุดิบคราฟต์และ Golden Rune */
+window.ER_DATA = Object.assign(window.ER_DATA || {}, {
+  walkCaelid: [
+    {
+      id: "k01", title: "เคลิด 1: ฝั่งตะวันตกและใต้", lv: "45–65", part: "base",
+      steps: [
+        { t: "w", s: "Smoldering Church: Anastasia, Tarnished-Eater บุกก่อนถึงทางเข้าโบสถ์", d: "เตรียมตัวก่อนเข้า — ชนะได้ Sacred Scorpion Charm" },
+        { t: "i", s: "Smoldering Church: Missionary's Cookbook [3] + Nomadic Warrior's Cookbook [14]", d: "ศพข้างโบสถ์ และศพ 2 ศพข้าง Site of Grace ฝั่งไกล" },
+        { t: "b", s: "Putrid Avatar → Greenburst Crystal Tear + Flame-Shrouding Cracked Tear", d: "ลงเนินทางตะวันออกของ Smoldering Church หน้า Minor Erdtree (Caelid)" },
+        { t: "r", s: "Minor Erdtree Catacombs", d: "หน้าผาทางตะวันออกเฉียงใต้ของ Minor Erdtree เล็กน้อย" },
+        { t: "i", s: "Minor Erdtree Catacombs: Imp Head (Wolf)", d: "ศพก้มบนโลงหินปลายโถงยาว เลยบันไดลิงไป" },
+        { t: "b", s: "Erdtree Burial Watchdog ×2 → Mad Pumpkin Head Ashes", d: "บอสของ Minor Erdtree Catacombs" },
+        { t: "i", s: "Shack of the Rotting: Preserving Boluses", d: "ศพในกระท่อม — Putrid Corpse ซ่อนที่มุมห้อง" },
+        { t: "i", s: "Fort Gael: Flame, Grant Me Strength", d: "ศพพิงกำแพงด้านซ้ายของป้อม ระหว่าง Flame Chariot 2 คัน — ล่อคันหนึ่งออกไปก่อน" },
+        { t: "i", s: "Fort Gael: Starscourge Heirloom + Katar", d: "หีบข้างเต็นท์ใกล้หอสังเกตการณ์ (มีวิญญาณยืนอยู่) / หีบห้องหลังประตูแท่นสูงตะวันออกเฉียงเหนือของ Lion Guardian" },
+        { t: "b", s: "Lion Guardian → Ash of War: Lion's Claw", d: "ใกล้ประตูป้อมชั้นล่าง — Rune Arc อยู่ที่ศพใกล้ประตูหลังล้มมัน" },
+        { t: "w", s: "หอสังเกตการณ์ Fort Gael มี Waygate ไป Redmane Castle", d: "" },
+        { t: "r", s: "Gael Tunnel (เข้าจากฝั่งเคลิด)", d: "ประตูฝั่งลิมเกรฟเปิดได้หลังเคลียร์จากฝั่งเคลิดเท่านั้น" },
+        { t: "i", s: "Gael Tunnel: Cross-Naginata + Somber Smithing Stone [2]", d: "ศพในถ้ำที่มีหมึกยักษ์แขวน (อุโมงค์ตะวันออก) / ห้องเล็กซ้ายของขอบที่สองใต้หลุม Site of Grace" },
+        { t: "b", s: "Magma Wyrm → Moonveil + Dragon Heart", d: "บอสของ Gael Tunnel" },
+        { t: "i", s: "Caelid Waypoint Ruins: Meteoric Ore Blade", d: "หีบห้องเล็กหลังโถงโลงหินใต้ดิน ลงบันไดตะวันตกเฉียงเหนือ (มี Prawn Miner)" },
+        { t: "i", s: "Map (Caelid)", d: "แท่นหินริมถนน Caelid Highway ด้านใต้" },
+        { t: "b", s: "Decaying Ekzykes → Dragon Heart", d: "ตะวันออกเฉียงใต้ของ Site of Grace Caelid Highway South ริมถนนหลัก" },
+        { t: "i", s: "Larval Tear", d: "Troll ปลอมเป็น Wandering Noble ที่คุกเข่าฝั่งตะวันตก — หน้าผาทางใต้ของ Caelid Highway South ข้างโลงหิน" },
+        { t: "i", s: "Golden Seed", d: "ถนนไป Redmane Castle ทางใต้ของทางแยก ใกล้ Nomadic Merchant (Caelid South) — ร้านนี้ขาย Stonesword Key" },
+        { t: "r", s: "Cathedral of Dragon Communion", d: "แลก Dragon Heart เป็นเวทมังกร — เวทพิเศษปลดล็อกเมื่อล้มมังกรนั้น ๆ (Agheel, Smarag, Ekzykes, Greyoll ฯลฯ)" },
+        { t: "w", s: "อย่าสู้ Banished Knight หน้าทางเข้า Cathedral ก่อนใช้แท่นบูชา", d: "wiki แจ้งว่าแท่นอาจใช้ไม่ได้ ถ้าเกิดให้พักที่ Site of Grace ผ่านเวลาแล้วกลับมา" },
+        { t: "b", s: "Night's Cavalry → Ash of War: Poison Moth Flight", d: "Caelid Highway ทางเหนือของ Site of Grace Cathedral of Dragon Communion — กลางคืนเท่านั้น" },
+        { t: "r", s: "Caelid Catacombs", d: "ตะวันออกเฉียงใต้ของ Cathedral of Dragon Communion ทางริมทะเล — คันโยกหลังกำแพงลับห้องกลางเปิดประตูบอส" },
+        { t: "i", s: "Caelid Catacombs: Miranda Sprout Ashes", d: "กำแพงลับหลังลงบันไดสู่หนอง เลี้ยวขวาตีมุมกำแพง" },
+        { t: "b", s: "Cemetery Shade → Kindred of Rot Ashes", d: "บอสของ Caelid Catacombs" }
+      ]
+    },
+    {
+      id: "k02", title: "เคลิด 2: Swamp of Aeonia และ Sellia", lv: "50–70", part: "base",
+      steps: [
+        { t: "i", s: "Street of Sages Ruins: Rock Sling", d: "ใต้ดิน ลงบันไดตะวันตกเฉียงเหนือ มี Servant of Rot เฝ้า" },
+        { t: "i", s: "Street of Sages Ruins: Meteorite Staff", d: "ศพแขวนหน้าต่างห้องเล็กที่มีดอกพิษ ซากฝั่งตะวันตกเฉียงใต้" },
+        { t: "i", s: "Street of Sages Ruins: Perfume Bottle + ชุด Perfumer Traveler", d: "ศพมุมซากอาคาร มีดอกพิษและ Servant of Rot / ศพมุมซาก" },
+        { t: "b", s: "Commander O'Neil → Commander's Standard + Unalloyed Gold Needle", d: "ลานทางใต้ของ Site of Grace Inner Aeonia — เข็มใช้ในเควส Millicent" },
+        { t: "b", s: "Death Rite Bird → Death's Poker", d: "ข้ามทางตะวันออกเฉียงใต้ของ Site of Grace Southern Aeonia Swamp Bank — กลางคืนเท่านั้น" },
+        { t: "q", s: "Gowry's Shack: เริ่มเควส Gowry/Millicent", d: "ก่อนถึง Sellia ใต้เนินตะวันออก — ได้ Sellia's Secret ระวังสุนัขยักษ์หน้ากระท่อม (อาจทำให้ Gowry ตาย)" },
+        { t: "q", s: "Church of the Plague: Millicent + Sacred Tear", d: "Millicent นั่งพิงผนังขวา — Sacred Tear หน้ารูปปั้น Marika" },
+        { t: "r", s: "Sellia, Town of Sorcery: จุดเตาไฟบนหอ 3 จุด", d: "เปิดห้องที่ถูกผนึกและประตูบอส — วิญญาณศัตรูล่องหนจนกว่าจะเข้าใกล้" },
+        { t: "i", s: "Sellia: Stonesword Key + Cerulean Tear Scarab", d: "ศพบนขอบปลายหลังคายาวทางตะวันตก / ศพปลายหลังคาเหนือหอเตาไฟที่สอง" },
+        { t: "i", s: "Sellia: Ash of War: Double Slash", d: "Teardrop Scarab ปลายตะวันตกของรากไม้ยักษ์" },
+        { t: "i", s: "Sellia: Night Comet + Imbued Sword Key", d: "หีบห้องที่ถูกผนึกด้านขวาของตรอกเหนือ / หีบห้องแรกซ้ายหลังบันไดตะวันออกเฉียงใต้ของบันไดใหญ่" },
+        { t: "i", s: "Sellia: Golden Seed + Redmane Painting", d: "ใต้ต้นไม้เรืองแสงบนยอดบันไดใหญ่ / ภาพสีแดงใต้ซากในตรอกกลาง" },
+        { t: "i", s: "Sellia: Staff of Loss + Spelldrake Talisman +1", d: "ศพบนระเบียง กระโดดลงจากรากใกล้เตาไฟที่ 3 / หีบในห้องใต้ระเบียงนั้น" },
+        { t: "i", s: "Sellia: Rotten Stray Ashes", d: "ศพในอาคารพังทางเหนือตามกำแพง" },
+        { t: "b", s: "Nox Swordstress & Nox Monk → Nox Flowing Sword", d: "ตะวันตกเฉียงเหนือของเมือง — เตาไฟทางตะวันตกเฉียงเหนือเปิดม่าน" },
+        { t: "i", s: "Lusat's Glintstone Staff", d: "หีบในอาคารทางเหนือของห้องบอส Nox" },
+        { t: "r", s: "Sellia Hideaway", d: "จาก Church of the Plague ขึ้นเนินเหนือใต้ซุ้มไม้ — กำแพงลวงตาหลังป้ายหลุมศพหลักในสุสานริมผา (Note: Hidden Cave บอกตำแหน่ง)" },
+        { t: "i", s: "Sellia Hideaway: Crystal Spear, Crystalian Ashes, Somber Smithing Stone [4]", d: "หีบหลังกำแพงลวงตาในถ้ำคริสตัลใหญ่ / หลังเคลียร์ห้องนักเวทเหนือหลุมกองไฟ / ทางกลับขึ้นใกล้หิ่งห้อยเงิน" },
+        { t: "b", s: "Putrid Crystalian ×3 → Crystal Torrent", d: "ใช้อาวุธทุบ (Strike) ทำให้เปลือกแตก" },
+        { t: "q", s: "Master Lusat → Stars of Ruin", d: "หลังม่านอาคมใน Sellia Hideaway — ต้องเดินเควส Sellen ถึงจุดที่กำหนดก่อน" },
+        { t: "r", s: "Gaol Cave (ต้องใช้ Stonesword Key 2 อัน)", d: "ทะเลสาบสีแดงทางตะวันออกของ Fort Gael — ดึงคันโยกข้างในเพื่อเปิดห้องขัง" },
+        { t: "b", s: "Frenzied Duelist → Regalia of Eochaid", d: "ในหลุมหลังแผ่นไม้ที่ทุบได้ — ดาบอยู่ในอุโมงค์ตะวันตกเฉียงใต้ของลานหลังชนะ" },
+        { t: "r", s: "Sellia Crystal Tunnel", d: "เข้าจากเคลิดได้ตามปกติ (หรือโดนหีบกับดักจาก Dragon-Burnt Ruins)" },
+        { t: "i", s: "Sellia Crystal Tunnel: Rock Blaster + Faithful's Canvas Talisman", d: "หีบในโรงเก็บของหลังโซน Glintstone Miner / ศพข้างผนังห้องที่มี Lesser Kindred บนแท่นสูง" },
+        { t: "b", s: "Fallingstar Beast → Somberstone Miner's Bell Bearing [1]", d: "บอสของ Sellia Crystal Tunnel (ได้ Smithing Stone [7] และ Somber [6] ด้วย)" }
+      ]
+    },
+    {
+      id: "k03", title: "เคลิด 3: Redmane Castle และ Starscourge Radahn", lv: "60–80", part: "base",
+      steps: [
+        { t: "r", s: "Redmane Castle (ก่อนเทศกาล)", d: "ข้ามสะพานหน้า Site of Grace Impassable Greatbridge ขึ้นไปที่ประตู หรือ Waygate จาก Fort Gael" },
+        { t: "i", s: "Ash of War: Flaming Strike + Miquella's Lily", d: "Teardrop Scarab ระหว่างหลุมศพซ้ายของทุ่ง ใกล้ต้นไม้ไร้ใบ / หลังต้นไม้ในทุ่งหลุมศพ" },
+        { t: "b", s: "Lion Guardian ×2 → Somber Smithing Stone [4] ×2", d: "เดินวนแถวประตูหลัก — ฆ่าแล้วไม่เกิดใหม่" },
+        { t: "i", s: "Somber Smithing Stone [5]", d: "ศพซ้ายของประติมากรรมถ้วยในลานกลาง" },
+        { t: "b", s: "Misbegotten Warrior & Crucible Knight → Ruins Greatsword", d: "ลานกลางก่อนเทศกาล — ได้ดาบเมื่อล้มทั้งคู่" },
+        { t: "w", s: "เทศกาล Radahn เริ่มเมื่อ", d: "แตะ Site of Grace ใน Altus Plateau / Mt. Gelmir หรือบอก Blaidd เรื่อง Radahn ใน Siofra River หรือคุยกับ Iji เรื่อง Jerren (เควส Ranni)" },
+        { t: "q", s: "ระหว่างเทศกาล: Finger Maiden Therolina ในลาน → ท่าทาง Polite Bow", d: "NPC อื่นในลาน: Blaidd, Alexander, Jerren, Okina, Lionel, Great Horned Tragoth" },
+        { t: "b", s: "Starscourge Radahn → Radahn's Great Rune + Remembrance of the Starscourge", d: "คุยกับ Jerren เพื่อเริ่ม — ขี่ม้าเรียก NPC จากป้ายทั้งหมด ขี่ตั้งฉากกับท่าดิ่งจากฟ้า (Scarlet Rot ได้ผลดีมาก)" },
+        { t: "w", s: "หลังล้ม Radahn: ดาวตกสร้าง Starfall Crater ในลิมเกรฟ เปิดทางไป Nokron", d: "คุยกับ Jerren ในโบสถ์แล้วพักที่ Site of Grace เพื่อจบเทศกาล" },
+        { t: "i", s: "หลังเทศกาล: Red-Hot Whetblade", d: "หอที่มี Radahn Knight และศพ — มีเฉพาะตอนไม่มีเทศกาล" },
+        { t: "i", s: "หลังเทศกาล: Flamberge, Armorer's Cookbook [4] และ [5]", d: "ยอดหอบันไดลิงที่มี Pumpkin Head / ศพหลังหอลานล่างด้านซ้าย / ห้องคล้ายคอกม้าหลังบันไดลิงบนหลังคา" },
+        { t: "i", s: "Smithing Stone [3]–[6] หลายก้อน", d: "หอเก็บอาวุธริมผา (ลงบันไดลิง 2 ขั้น), โบสถ์, หีบบนกำแพงที่ Redmane Knight เฝ้า, หลังคาฝั่งตะวันตก, กองศพใต้ตะแลงแกง" },
+        { t: "r", s: "War-Dead Catacombs (หลังล้ม Radahn)", d: "มุมเหนือสุดของ Wailing Dunes ประตูเล็กบนหน้าผา" },
+        { t: "i", s: "War-Dead Catacombs: Collapsing Stars + Radahn Soldier Ashes", d: "หีบชั้นล่างที่เต็มไปด้วย Scarlet Rot / ศพบนพื้นห้อง Scarlet Rot ขึ้นบันไดเลยระเบียงห้องรูปปั้น" },
+        { t: "b", s: "Putrid Tree Spirit → Redmane Knight Ogha Ashes + Golden Seed", d: "บอสของ War-Dead Catacombs" }
+      ]
+    },
+    {
+      id: "k04", title: "ดรากอนแบร์โรว์", lv: "70–100", part: "base",
+      steps: [
+        { t: "r", s: "เข้า Dragonbarrow", d: "ขึ้นเนินตะวันออกของ Caelem Ruins แล้วขี่ม้ากระโดดข้ามหุบ หรือใช้ Sending Gate จาก Third Church of Marika (ไป Bestial Sanctum)" },
+        { t: "i", s: "Map (Dragonbarrow)", d: "แท่นหินริมถนน ทางตะวันออกของ Site of Grace Dragonbarrow West" },
+        { t: "r", s: "Isolated Merchant's Shack", d: "ที่ราบสูงฝั่งตะวันตก — ขาย Lost Ashes of War, Note: Hidden Cave, Spiked Caestus, ชุด Land of Reeds" },
+        { t: "i", s: "Ash of War: Sky Shot", d: "Teardrop Scarab บนหน้าผาตะวันตกเฉียงเหนือของกระท่อม" },
+        { t: "b", s: "Bell Bearing Hunter → Gravity Stone Peddler's Bell Bearing", d: "กระท่อม Isolated Merchant ตอนกลางคืน (หลังเคยไป Stormveil) — แรงมาก ไม่แนะนำช่วงต้น" },
+        { t: "r", s: "Abandoned Cave", d: "ผนังตะวันออกของหุบ ตะวันตกเฉียงเหนือของ Sellia Evergaol — ข้ามหุบบนต้นไม้จากฝั่งตะวันตก (ถ้ำเต็มไปด้วย Scarlet Rot)" },
+        { t: "i", s: "Abandoned Cave: Venomous Fang + Serpent Bow", d: "ขอบที่ปีนขึ้นทาง Iron Virgin พังซ้ายของห้องดอก Miranda ยักษ์ / ในบ่อใต้ห้องหลังห้องน้ำพุร้อนที่สอง" },
+        { t: "b", s: "Cleanrot Knight ×2 → Golden Scarab", d: "บอสของ Abandoned Cave" },
+        { t: "b", s: "Sellia Evergaol: Battlemage Hugues → Battlemage Hugues Ashes", d: "บนหน้าผา — จาก Dragonbarrow West ตามถนนไปตะวันออก ลงใต้ตรงที่ได้แผนที่" },
+        { t: "b", s: "Elder Dragon Greyoll → Dragon Heart ×5", d: "นอนในทุ่งทางตะวันตกของ Fort Faroth — ไม่สู้กลับจนกว่าจะโดนตี ปลดล็อก Greyoll's Roar" },
+        { t: "i", s: "Fort Faroth: Dectus Medallion (Right)", d: "หีบบนยอดหอ — เข้าประตูหลัก ผ่านห้องมืด (ค้างคาว, Chanting Winged Dame) ขึ้นบันไดลิง" },
+        { t: "i", s: "Fort Faroth: Radagon's Soreseal", d: "จากยอดหอเหรียญไปหลังคาหลัก ฆ่า Spectral Knight ลงช่องหลังคาเล็กที่สองสู่แท่นไม้ ตามแท่นที่มีหนูลงบันไดลิง" },
+        { t: "i", s: "Stonesword Key", d: "บนหินใหญ่ที่มีศพและเก้าอี้ ทางตะวันตกของ Fort Faroth" },
+        { t: "r", s: "Bestial Sanctum: Gurranq, Beast Clergyman", d: "Black Blade Kindred เฝ้าข้างนอก (ไม่ต้องสู้ก็ได้) — Site of Grace อยู่ขวามือตอนเข้า" },
+        { t: "q", s: "มอบ Deathroot ให้ Gurranq (รางวัลตามลำดับ)", d: "1 Clawmark Seal + Beast Eye, 2 Bestial Sling, 3 Bestial Vitality, 4 Ash of War: Beast's Roar, 5 Beast Claw, 6 Stone of Gurranq, 7 Beastclaw Greathammer, 8 Gurranq's Beast Claw, 9 Ancient Dragon Smithing Stone" },
+        { t: "w", s: "หลังมอบ Deathroot ครั้งที่ 4 Gurranq จะคลั่งโจมตี", d: "ตีเขาพอสมควรหรือตายครั้งหนึ่ง เขาจะกลับมาปกติ" },
+        { t: "i", s: "Dragoncrest Shield Talisman + Cinquedea", d: "หลัง Bestial Sanctum ค่อย ๆ กระโดดลงหลายชั้น" },
+        { t: "b", s: "Black Blade Kindred → Gargoyle's Blackblade + Gargoyle's Black Halberd", d: "หน้า Bestial Sanctum (ไม่บังคับ)" },
+        { t: "r", s: "Divine Tower of Caelid (หลังได้ Radahn's Great Rune)", d: "ขี่ม้าตะวันออกเฉียงเหนือจาก Dragonbarrow West แล้วปีนรากไม้ขึ้นข้างหอ — แท่นบางอันพังแต่ไม่มีดาเมจตก" },
+        { t: "i", s: "Divine Tower of Caelid: Somber Smithing Stone [8], Stonesword Key, Numen's Rune, Rune Arc", d: "Teardrop Scarab บนรากตาย / นอกกำแพงหอ / ศพทางกลางหลังบันไดลิง / ศพปลายทางเดินหลัง Blackflame Monk" },
+        { t: "b", s: "Godskin Apostle → ชุด Godskin Apostle", d: "ชั้นใต้ดินของหอ หลัง Site of Grace Divine Tower Basement" },
+        { t: "i", s: "Godslayer's Greatsword", d: "หีบในห้องหลังห้อง Godskin Apostle" },
+        { t: "i", s: "Divine Tower of Caelid: เปิดพลัง Radahn's Great Rune", d: "ชั้นบนสุดของหอ" },
+        { t: "r", s: "Dragonbarrow Cave", d: "ถนนเหนือสุดไปตะวันออก ปากถ้ำบนหน้าผาใต้ Minor Erdtree" },
+        { t: "i", s: "Dragonbarrow Cave: Bull-Goat's Talisman", d: "ศพในถ้ำทางใต้ (มีกวางและกระต่าย)" },
+        { t: "b", s: "Beastman of Farum Azula ×2 → Flamedrake Talisman +2", d: "ปลายถ้ำ ผ่านอุโมงค์ตะวันออกและหลุม" },
+        { t: "b", s: "Putrid Avatar → Opaline Hardtear + Stonebarb Cracked Tear", d: "ขึ้นเนินตะวันออกของ Dragonbarrow Fork ชิดขวาที่ทางแยก หน้า Minor Erdtree (Dragonbarrow)" },
+        { t: "i", s: "Lenne's Rise: Memory Stone", d: "หีบบนยอดหอ — ใช้ Spiritspring ใต้หอกระโดดขึ้นระเบียงด้านใต้ (ระวังพื้นที่พิษรอบหอ)" },
+        { t: "b", s: "Night's Cavalry → Ash of War: Bloodhound's Step", d: "สะพานทางเหนือของ Site of Grace Lenne's Rise — กลางคืนเท่านั้น" },
+        { t: "b", s: "Flying Dragon Greyll → Dragon Heart", d: "สะพานทางใต้ของ Site of Grace Farum Greatbridge" }
+      ]
+    }
+  ]
+});
