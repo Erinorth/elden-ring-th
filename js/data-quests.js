@@ -48,10 +48,13 @@ window.ER_DATA = Object.assign(window.ER_DATA || {}, {
     {
       id: "goldmask", name: "Goldmask & Brother Corhyn", th: "โกลด์มาสก์ และ บราเดอร์คอร์ฮิน", reward: "ฉากจบ Age of Order",
       steps: [
-        "หลังล้ม Morgott คุยกับ Corhyn ที่ Roundtable Hold ว่าเขาจะออกตามหา Goldmask",
-        "พบทั้งสองบนสะพานที่ Altus Plateau ใกล้ Erdtree-Gazing Hill",
-        "ไขปริศนา Golden Order Fundamentalism ใน Leyndell (ใช้ Law of Regression)",
-        "หลังล้ม Maliketh ตามหา Goldmask อีกครั้งเพื่อรับ Mending Rune of Perfect Order"
+        "พบ Corhyn ที่ห้องหลัก Roundtable Hold",
+        "ที่ Altus Plateau พบ Corhyn บนถนนทางเหนือของ Altus Highway Junction",
+        "พบ Goldmask ส่วนเหนือของสะพาน Forest-Spanning Greatbridge แล้วบอก Corhyn",
+        "เมื่อเข้า Leyndell ได้ ทั้งสองอยู่บนหน้าผาตะวันออกของโคลอสเซียม",
+        "ได้ Law of Regression (Golden Order Principia หรือซื้อ 10,000 รูน) แล้วร่ายบนข้อความ Regression หน้ารูปปั้นใต้ Erdtree Sanctuary (INT 37) — ต้องทำก่อนเผา Erdtree",
+        "บอกความลับกับ Goldmask — ทั้งสองย้ายไปสะพานทางใต้ของ Stargazers' Ruins (Mountaintops)",
+        "หลัง Farum Azula: Goldmask ใต้หน้าผาโคลอสเซียมใน Ashen Capital มอบ Mending Rune of Perfect Order"
       ]
     },
     {
@@ -70,6 +73,26 @@ window.ER_DATA = Object.assign(window.ER_DATA || {}, {
         "ช่วย Kenneth Haight กวาดล้างศัตรูที่ Fort Haight (ลิมเกรฟตะวันออก)",
         "หลังล้ม Godrick คุยกับ Kenneth ที่ห้องบัลลังก์ Stormveil แล้วบอก Nepheli ที่ Roundtable Hold",
         "Nepheli ขึ้นเป็นเจ้าปราสาท ได้รางวัลจาก Kenneth"
+      ]
+    },
+    {
+      id: "dungeater", name: "Dung Eater", th: "ผู้กินมูลสัตว์", reward: "ฉากจบ Blessing of Despair",
+      steps: [
+        "หลังถึง Altus Plateau พบเขาในห้องล็อกที่ Roundtable Hold แสดง Seedbed Curse 1 อัน รับ Sewer-Gaol Key",
+        "ปล่อยร่างจริงของเขาในคุก Subterranean Shunning-Grounds",
+        "เขาบุกที่คูเมืองนอก Leyndell — ชนะได้ Sword of Milos (ทำเควส Boggart ให้จบก่อน)",
+        "มอบ Seedbed Curse รวม 5 อันให้ร่างที่ถูกมัดในคุก — ได้ Mending Rune of the Fell Curse",
+        "ห้ามมอบ Seluvis's Potion ให้เขา เควสจะจบทันที"
+      ]
+    },
+    {
+      id: "hyetta", name: "Hyetta", th: "ไฮเอตตา", reward: "Frenzied Flame Seal",
+      steps: [
+        "หลังเควส Irina พบเธอข้าง Lake-Facing Cliffs มอบ Shabriri Grape",
+        "มอบองุ่นอีกครั้งทางตะวันตกของ Purified Ruins",
+        "ทางเหนือของ Gate Town Bridge มอบองุ่นและบอกว่ามันคืออะไร",
+        "Bellum Church: มอบ Fingerprint Grape (จาก Festering Fingerprint Vyke)",
+        "Frenzied Flame Proscription: หลังรับเพลิงคลั่งคุยกับเธอจนหมด ได้ Frenzied Flame Seal"
       ]
     }
   ]

@@ -2,22 +2,7 @@
    type: r = เส้นทาง/Site of Grace, b = บอส, i = ไอเทม, q = เควส NPC, w = ระวังพลาด (missable) */
 /* บทลิมเกรฟ คาบสมุทรร่ำไห้ และ Stormveil อยู่ในไฟล์แยก (โหลดก่อนไฟล์นี้) */
 window.ER_DATA = Object.assign(window.ER_DATA || {}, {
-  walkthrough: (window.ER_DATA.walkLimgrave || []).concat(window.ER_DATA.walkWeepStorm || [], window.ER_DATA.walkLiurnia || [], window.ER_DATA.walkCaelid || [], window.ER_DATA.walkAltus || [], window.ER_DATA.walkUnderground || [], [
-    {
-      id: "c10", title: "เมืองหลวง Leyndell", lv: "80–100", part: "base",
-      steps: [
-        { t: "w", s: "ต้องมี Great Rune อย่างน้อย 2 ชิ้นจึงเข้าเมืองหลวงได้" },
-        { t: "b", s: "Capital Outskirts: Draconic Tree Sentinel" },
-        { t: "b", s: "Leyndell: Godfrey, First Elden Lord (ร่างทอง)" },
-        { t: "q", s: "D และ Fia: เหตุการณ์ใน Roundtable Hold หลังมาถึง Leyndell" },
-        { t: "b", s: "Subterranean Shunning-Grounds (ท่อระบายน้ำ): Mohg, the Omen" },
-        { t: "w", s: "Frenzied Flame Proscription ใต้ท่อระบายน้ำ: อย่ายอมรับเพลิงคลั่งถ้าไม่ต้องการฉากจบนั้น" },
-        { t: "q", s: "พบ Dung Eater ในท่อระบายน้ำ (เควส Blessing of Despair)" },
-        { t: "b", s: "Morgott, the Omen King ได้ Morgott's Great Rune" },
-        { t: "i", s: "หลังล้ม Morgott ได้ Rold Medallion สำหรับลิฟต์ Grand Lift of Rold" },
-        { t: "q", s: "Erdtree Sanctuary: ไขปริศนา Law of Regression ให้ Goldmask" }
-      ]
-    },
+  walkthrough: (window.ER_DATA.walkLimgrave || []).concat(window.ER_DATA.walkWeepStorm || [], window.ER_DATA.walkLiurnia || [], window.ER_DATA.walkCaelid || [], window.ER_DATA.walkAltus || [], window.ER_DATA.walkUnderground || [], window.ER_DATA.walkLeyndell || [], [
     {
       id: "c12", title: "ยอดเขายักษ์และ Haligtree", lv: "100–130", part: "base",
       steps: [
