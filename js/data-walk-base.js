@@ -1,43 +1,8 @@
 /* Walkthrough เกมหลัก — เรียงตามลำดับที่แนะนำ
    type: r = เส้นทาง/Site of Grace, b = บอส, i = ไอเทม, q = เควส NPC, w = ระวังพลาด (missable) */
-/* บทลิมเกรฟอยู่ใน data-walk-limgrave.js (โหลดก่อนไฟล์นี้) */
+/* บทลิมเกรฟ คาบสมุทรร่ำไห้ และ Stormveil อยู่ในไฟล์แยก (โหลดก่อนไฟล์นี้) */
 window.ER_DATA = Object.assign(window.ER_DATA || {}, {
-  walkthrough: (window.ER_DATA.walkLimgrave || []).concat([
-    {
-      id: "c03", title: "คาบสมุทรร่ำไห้ (Weeping Peninsula)", lv: "15–35", part: "base",
-      steps: [
-        { t: "r", s: "ข้าม Bridge of Sacrifice ทางใต้ของลิมเกรฟ", d: "ระวังทหารยิงปืนใหญ่บนสะพาน" },
-        { t: "i", s: "Bridge of Sacrifice: Stonesword Key", d: "ศพกลางสะพาน" },
-        { t: "q", s: "พบ Irina ทางใต้ของสะพาน รับ Irina's Letter", d: "นำจดหมายไปให้พ่อของเธอที่ Castle Morne" },
-        { t: "i", s: "Church of Pilgrimage: Sacred Tear" },
-        { t: "b", s: "Tombsward Catacombs: Cemetery Shade" },
-        { t: "b", s: "Impaler's Catacombs: Erdtree Burial Watchdog" },
-        { t: "b", s: "Earthbore Cave: Runebear" },
-        { t: "b", s: "Tombsward Cave: Miranda the Blighted Bloom" },
-        { t: "b", s: "Morne Tunnel: Scaly Misbegotten" },
-        { t: "b", s: "Weeping Evergaol: Ancient Hero of Zamor" },
-        { t: "b", s: "Erdtree Avatar ที่ Minor Erdtree ฝั่งตะวันออกของคาบสมุทร" },
-        { t: "b", s: "Night's Cavalry บนถนนสู่ Castle Morne ตอนกลางคืน" },
-        { t: "i", s: "Castle Morne: เก็บ Claymore ระหว่างทางขึ้นปราสาท" },
-        { t: "b", s: "Castle Morne: Leonine Misbegotten ได้ Grafted Blade Greatsword" }
-      ]
-    },
-    {
-      id: "c04", title: "ปราสาท Stormveil และ Roundtable Hold", lv: "20–35", part: "base",
-      steps: [
-        { t: "b", s: "Stormgate: Margit, the Fell Omen ได้ Talisman Pouch (หา Margit's Shackle จาก Patches ช่วยได้)" },
-        { t: "q", s: "Gostoc เฝ้าประตู แนะนำทางข้าง — อย่าเชื่อเขาทั้งหมด" },
-        { t: "q", s: "พบ Nepheli Loux หน้าห้องบอส เรียกเธอช่วยสู้ Godrick ได้" },
-        { t: "i", s: "Stormveil: Golden Seed และไอเทมอื่น ๆ — สำรวจหลังคาและห้องลับให้ครบ" },
-        { t: "b", s: "Godrick the Grafted ได้ Godrick's Great Rune + Remembrance of the Grafted" },
-        { t: "r", s: "ไป Roundtable Hold (วาร์ปผ่านแผนที่) พบ Two Fingers, Enia, Hewg ช่างตีเหล็ก, Fia, D, Rogier" },
-        { t: "w", s: "คุยกับ Rogier ที่ Roundtable Hold ให้ครบก่อนเขาเสียชีวิต (เควสของเขาเชื่อมกับ Ranni)" },
-        { t: "i", s: "Divine Tower of Limgrave (ผ่านกำแพงด้านหลัง Stormveil): เปิดพลัง Godrick's Great Rune" },
-        { t: "i", s: "Boltdrake Talisman", d: "ศพบนบันไดที่ขึ้นไปทาง Divine Tower of Limgrave ก่อนถึงสะพาน" },
-        { t: "i", s: "Ash-of-War Scarab (หมวก)", d: "กระโดดลงหลังขอบสะพานก่อนถึง Waygate" },
-        { t: "i", s: "Golem Greatbow (สุ่มดรอป)", d: "จาก Golem ยิงธนูยักษ์บนสะพาน Divine Tower" }
-      ]
-    },
+  walkthrough: (window.ER_DATA.walkLimgrave || []).concat(window.ER_DATA.walkWeepStorm || [], [
     {
       id: "c05", title: "ลิวร์เนียแห่งทะเลสาบ ภาคใต้และตะวันตก", lv: "30–55", part: "base",
       steps: [
