@@ -2,40 +2,7 @@
    type: r = เส้นทาง/Site of Grace, b = บอส, i = ไอเทม, q = เควส NPC, w = ระวังพลาด (missable) */
 /* บทลิมเกรฟ คาบสมุทรร่ำไห้ และ Stormveil อยู่ในไฟล์แยก (โหลดก่อนไฟล์นี้) */
 window.ER_DATA = Object.assign(window.ER_DATA || {}, {
-  walkthrough: (window.ER_DATA.walkLimgrave || []).concat(window.ER_DATA.walkWeepStorm || [], [
-    {
-      id: "c05", title: "ลิวร์เนียแห่งทะเลสาบ ภาคใต้และตะวันตก", lv: "30–55", part: "base",
-      steps: [
-        { t: "r", s: "จาก Stormveil เดินทางขึ้นเหนือสู่ Lake-Facing Cliffs" },
-        { t: "b", s: "Liurnia ตะวันตก: Glintstone Dragon Smarag เฝ้า Academy Glintstone Key (ขโมยกุญแจได้ไม่ต้องสู้)" },
-        { t: "b", s: "Bloodhound Knight ใน Lakeside Crystal Cave" },
-        { t: "b", s: "Cuckoo's Evergaol: Bols, Carian Knight" },
-        { t: "b", s: "Kingsrealm Ruins: Royal Revenant" },
-        { t: "b", s: "Ringleader's Evergaol: Black Knife Alecto (ยาก) ได้ Black Knife Tiche" },
-        { t: "b", s: "Road's End Catacombs: Spiritcaller Snail" },
-        { t: "b", s: "Black Knife Catacombs: Cemetery Shade" },
-        { t: "b", s: "Raya Lucaria Crystal Tunnel: Crystalian" },
-        { t: "b", s: "Malefactor's Evergaol: Adan, Thief of Fire" },
-        { t: "b", s: "Erdtree Avatar 2 ตัว ใน Liurnia (ตะวันออกเฉียงใต้ และ ตะวันตกเฉียงเหนือ)" },
-        { t: "q", s: "Slumbering Wolf's Shack ทางตะวันตกของทะเลสาบ: เริ่มเควส Albinauric Latenna" },
-        { t: "q", s: "Village of the Albinaurics: ล้ม Omenkiller ช่วย Albus (ได้ครึ่งเหรียญ Haligtree ภายหลัง)" }
-      ]
-    },
-    {
-      id: "c06", title: "สถาบัน Raya Lucaria และ Caria Manor", lv: "40–60", part: "base",
-      steps: [
-        { t: "b", s: "Raya Lucaria Academy: Red Wolf of Radagon" },
-        { t: "b", s: "Rennala, Queen of the Full Moon ได้ Great Rune of the Unborn — ใช้ Larval Tear รีเซ็ตค่าสถานะกับเธอได้" },
-        { t: "i", s: "Academy: สำรวจห้องสมุดและหลังคา มีเวทและอุปกรณ์สายเวทหลายชิ้น" },
-        { t: "w", s: "ไปหาร่างของ Sellen ใน Academy (เควส Sellen)" },
-        { t: "b", s: "Caria Manor ทางเหนือ: Royal Knight Loretta ได้ Loretta's Greatbow" },
-        { t: "i", s: "Caria Manor: Sword of Night and Flame ในหีบระหว่างทาง" },
-        { t: "q", s: "Ranni's Rise (Three Sisters): เข้าร่วมกับ Ranni เริ่มเควสหลัก" },
-        { t: "i", s: "Divine Tower of Liurnia (ผ่าน Carian Study Hall): เปิดพลัง Great Rune ของ Rennala" },
-        { t: "r", s: "ไป Grand Lift of Dectus ต้องมี Dectus Medallion ทั้งสองครึ่ง หรือใช้ Ruin-Strewn Precipice" },
-        { t: "b", s: "Ruin-Strewn Precipice: Magma Wyrm Makar — ทางลับขึ้น Altus" }
-      ]
-    },
+  walkthrough: (window.ER_DATA.walkLimgrave || []).concat(window.ER_DATA.walkWeepStorm || [], window.ER_DATA.walkLiurnia || [], [
     {
       id: "c07", title: "เคลิดและดรากอนแบร์โรว์", lv: "45–75", part: "base",
       steps: [
