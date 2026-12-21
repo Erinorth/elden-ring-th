@@ -2,24 +2,7 @@
    type: r = เส้นทาง/Site of Grace, b = บอส, i = ไอเทม, q = เควส NPC, w = ระวังพลาด (missable) */
 /* บทลิมเกรฟ คาบสมุทรร่ำไห้ และ Stormveil อยู่ในไฟล์แยก (โหลดก่อนไฟล์นี้) */
 window.ER_DATA = Object.assign(window.ER_DATA || {}, {
-  walkthrough: (window.ER_DATA.walkLimgrave || []).concat(window.ER_DATA.walkWeepStorm || [], window.ER_DATA.walkLiurnia || [], window.ER_DATA.walkCaelid || [], window.ER_DATA.walkAltus || [], [
-    {
-      id: "c08", title: "โลกใต้ดิน: Siofra, Nokron, Ainsel, Lake of Rot", lv: "50–90", part: "base",
-      steps: [
-        { t: "r", s: "Siofra River Well (Mistwood) ลงไปที่ Siofra River" },
-        { t: "b", s: "Siofra: Ancestor Spirit (จุดตะเกียงครบก่อนเข้าห้องบอส)" },
-        { t: "r", s: "หลัง Radahn: หลุมอุกกาบาต Mistwood ลงไป Nokron, Eternal City" },
-        { t: "b", s: "Nokron: Mimic Tear (ได้ Silver Tear Mask) และ Mimic Tear Ashes ในเมือง" },
-        { t: "b", s: "Nokron: Regal Ancestor Spirit (Hallowhorn Grounds)" },
-        { t: "b", s: "Siofra Aqueduct: Valiant Gargoyles (คู่) — ทางไป Deeproot Depths" },
-        { t: "i", s: "Night's Sacred Ground (Nokron): Fingerslayer Blade สำหรับเควส Ranni" },
-        { t: "r", s: "Ainsel River: ลงผ่าน Ainsel River Well ใน Liurnia" },
-        { t: "b", s: "Ainsel River: Dragonkin Soldier of Nokstella" },
-        { t: "b", s: "Lake of Rot: Astel, Naturalborn of the Void (เควส Ranni)" },
-        { t: "b", s: "Deeproot Depths: Crucible Knight Siluria" },
-        { t: "b", s: "Deeproot Depths: Fia's Champions (เควส Fia)" }
-      ]
-    },
+  walkthrough: (window.ER_DATA.walkLimgrave || []).concat(window.ER_DATA.walkWeepStorm || [], window.ER_DATA.walkLiurnia || [], window.ER_DATA.walkCaelid || [], window.ER_DATA.walkAltus || [], window.ER_DATA.walkUnderground || [], [
     {
       id: "c10", title: "เมืองหลวง Leyndell", lv: "80–100", part: "base",
       steps: [
@@ -33,15 +16,6 @@ window.ER_DATA = Object.assign(window.ER_DATA || {}, {
         { t: "b", s: "Morgott, the Omen King ได้ Morgott's Great Rune" },
         { t: "i", s: "หลังล้ม Morgott ได้ Rold Medallion สำหรับลิฟต์ Grand Lift of Rold" },
         { t: "q", s: "Erdtree Sanctuary: ไขปริศนา Law of Regression ให้ Goldmask" }
-      ]
-    },
-    {
-      id: "c11", title: "เส้นทางลับ: Mohgwyn Palace", lv: "90–120", part: "base",
-      steps: [
-        { t: "r", s: "ทางที่ 1: ทำเควส White Mask Varré จนได้ Pureblood Knight's Medal แล้วใช้วาร์ปไป Mohgwyn" },
-        { t: "r", s: "ทางที่ 2: เข้า Waygate ใน Consecrated Snowfield ให้มันวาร์ปไป Mohgwyn" },
-        { t: "b", s: "Mohg, Lord of Blood ได้ Mohg's Great Rune (จำเป็นต่อการเข้า DLC)" },
-        { t: "w", s: "หลังล้ม Mohg ยังไม่ต้องรีบเข้า DLC — แนะนำจบสายเกมหลักก่อน" }
       ]
     },
     {

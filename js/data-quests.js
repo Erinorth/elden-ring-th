@@ -4,13 +4,17 @@ window.ER_DATA = Object.assign(window.ER_DATA || {}, {
     {
       id: "ranni", name: "Ranni the Witch", th: "แรนนี่ แม่มดแห่งดวงจันทร์", reward: "Dark Moon Greatsword + ฉากจบ Age of the Stars",
       steps: [
-        "คุยกับ Renna ที่ Church of Elleh ตอนกลางคืน (หลังได้ Torrent)",
-        "ล้ม Rennala แล้วไป Ranni's Rise ทางตะวันตกของลิวร์เนีย ตกลงรับใช้ Ranni",
-        "หลังล้ม Starscourge Radahn ดาวตกเปิดทางลงไป Nokron, Eternal City",
-        "เก็บ Fingerslayer Blade ที่ Night's Sacred Ground ใน Nokron แล้วนำไปให้ Ranni",
-        "ไป Ainsel River หยิบตุ๊กตา Miniature Ranni คุยกับตุ๊กตาที่ Site of Grace",
-        "ผ่าน Lake of Rot ล้ม Astel แล้วเปิดหีบเพื่อรับแหวนของ Ranni",
-        "สวมแหวนให้ร่างของ Ranni ที่ Cathedral of Manus Celes (Moonlight Altar)"
+        "พบ Renna ที่ Church of Elleh ตอนกลางคืน (หลังได้ Torrent) รับ Spirit Calling Bell",
+        "ล้ม Royal Knight Loretta ที่ Caria Manor แล้วขึ้น Ranni's Rise ใน Three Sisters รับใช้ Ranni",
+        "คุยกับ Blaidd (Siofra River), Seluvis แล้ว Sellen ที่ Waypoint Ruins — ซื้อ Magic Scorpion Charm จาก Seluvis ก่อนขั้นต่อไป",
+        "ล้ม Starscourge Radahn เพื่อเปิด Nokron",
+        "เก็บ Fingerslayer Blade ใน Night's Sacred Ground มอบให้ Ranni ได้ Carian Inverted Statue",
+        "คุยกับ Iji แล้วขึ้น Renna's Rise (หีบ: Snow Witch Set) ใช้ Waygate ไป Ainsel River Main เก็บ Miniature Ranni",
+        "ล้ม Baleful Shadow ใน Nokstella ได้ Discarded Palace Key",
+        "เปิดหีบข้าง Rennala ใน Grand Library ได้ Dark Moon Ring",
+        "ผ่าน Lake of Rot ล้ม Astel ใน Grand Cloister ออกสู่ Moonlight Altar",
+        "Cathedral of Manus Celes: สวม Dark Moon Ring ให้ร่างของ Ranni ได้ Dark Moon Greatsword",
+        "หลังล้ม Elden Beast ใช้สัญลักษณ์สีฟ้าข้างร่างของ Marika เพื่อฉากจบ Age of the Stars"
       ]
     },
     {
