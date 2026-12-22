@@ -63,10 +63,10 @@ window.ER_DATA = Object.assign(window.ER_DATA || {}, {
     {
       id: "fia", name: "Fia, Deathbed Companion", th: "ฟีอา คู่เคียงข้างเตียงมรณะ", reward: "ฉากจบ Age of Despair",
       steps: [
-        "ยอมให้ Fia กอดที่ Roundtable Hold และรับ Weathered Dagger ไปส่งให้ D",
+        "ยอมให้ Fia กอดที่ Roundtable Hold แล้วรับ Weathered Dagger",
         "ส่งมีดให้ D ที่ Roundtable Hold แล้วรอเหตุการณ์ที่ D ถูกสังหาร",
-        "ไปที่ Deeproot Depths ตามหา Fia และคุยกับเธอ",
-        "ล้ม Lichdragon Fortissax ในความฝันของ Fia แล้วรับ Mending Rune of the Death-Prince"
+        "ไปที่ Deeproot Depths ล้ม Fia's Champions แล้วคุยกับ Fia ที่ Prince of Death's Throne",
+        "มอบ Cursemark of Death (จาก Divine Tower of Liurnia) คุย 3 ครั้ง โหลดพื้นที่ใหม่ เลือก Enter the Deathbed Dream แล้วล้ม Lichdragon Fortissax รับ Mending Rune of the Death-Prince"
       ]
     },
     {
