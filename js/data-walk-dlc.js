@@ -87,7 +87,7 @@ window.ER_DATA.walkthrough = (window.ER_DATA.walkthrough || []).concat([
   {
     id: "x05", title: "DLC 5: Shadow Keep และ Messmer", lv: "Blessing 8–12", part: "dlc",
     steps: [
-      { t: "b", s: "Golden Hippopotamus → Aspects of the Crucible: Thorns + Scadutree Fragment ×2", d: "บนลิฟต์ประตูหลัก — เปิด Main Gate Plaza" },
+      { t: "b", s: "Golden Hippopotamus → Aspects of the Crucible: Thorns + Scadutree Fragment ×2", d: "ขึ้นลิฟต์จาก Site of Grace Shadow Keep Main Gate — บอสไม่บังคับ (ล้มแล้วสำรวจต่อได้สะดวกขึ้น และนับเป็นเงื่อนไขหนึ่งของเควส Thiollier)" },
       { t: "i", s: "Marika statue: Scadutree Fragment + Fire Knight's Seal", d: "หลังระบายน้ำท่วมด้วยกลไกบันไดลิง" },
       { t: "i", s: "Church District: Mantle of Thorns, Somber [5], Iris of Occultation, Battlefield Priest's Cookbook [1]", d: "Lesser Ulcerated Tree Spirit ตัวแรกข้างต้นไม้ใหญ่ / ศพข้างต้นไม้ / Tree Spirit ตัวที่สองฝั่งตะวันออก / แท่นโบสถ์ชั้นบน" },
       { t: "i", s: "Tree-Worship Sanctum: Iris of Grace + Marika's Rune", d: "ฐานรูปปั้นกลาง / ศพใต้ Sanctum" },
@@ -200,7 +200,7 @@ window.ER_DATA.walkthrough = (window.ER_DATA.walkthrough || []).concat([
       { t: "i", s: "Spira + Scadutree Fragment", d: "แท่นบนแพลตฟอร์มจากกิ่งไม้ข้างบันได Spiral Rise / แท่นบนยอดบันได Spiral Rise" },
       { t: "i", s: "Euporia + Scadutree Fragment (Belurat ลับ)", d: "ทางลับจาก Enir-Ilim กลับ Belurat — ศพข้างแท่นข้ามสะพานหลังประตู / ฐานรูปปั้นคลุมผ้าในลาน" },
       { t: "i", s: "Horned Warrior Ashes, Horned Warrior's Greatsword, Somber Ancient Dragon Smithing Stone, Scadutree Fragment", d: "หลัง Spiral Rise และ Cleansing Chamber Anteroom (Divine Beast Warrior ดรอปดาบ)" },
-      { t: "w", s: "การต่อสู้กับ Needle Knight Leda และพวกพ้อง (ถ้าทำเควสถึงจุดนั้น)", d: "ได้อุปกรณ์ของ NPC แต่ละคนหลังกลับโลก — Ansbach และ Thiollier เรียกได้ข้างประตูหมอกบอส" },
+      { t: "w", s: "การต่อสู้กับ Needle Knight Leda และพวกพ้อง", d: "Cleansing Chamber Anteroom บนทางไป Gate of Divinity — ได้อุปกรณ์ของ NPC แต่ละคนหลังกลับโลก; Ansbach และ Thiollier เรียกได้ข้างประตูหมอกของ Radahn (ขึ้นบันไดจาก Divine Gate Front Staircase)" },
       { t: "w", s: "แนะนำ Scadutree Blessing 18–20 และได้ Miquella's Great Rune (จาก Scadutree Avatar) ก่อนสู้", d: "Golden Vow ทั้งสองเฟส, Black Flame's Protection เฟสแรก" },
       { t: "b", s: "Promised Consort Radahn → Remembrance of a God and a Lord", d: "ขึ้นบันไดจาก Divine Gate Front Staircase — เฟส 2 เริ่มที่ HP ต่ำกว่า 65%" },
       { t: "q", s: "หลังบอส: Ansbach ทิ้ง Obsidian Lamina + Furious Blade of Ansbach + ชุดของเขา (ถ้ายังมีชีวิต)", d: "" }

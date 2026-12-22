@@ -95,7 +95,7 @@ window.ER_DATA = Object.assign(window.ER_DATA || {}, {
         { t: "i", s: "Haligtree Soldier Ashes + Haligtree Knight Helm", d: "ข้างถ้วยใหญ่ใกล้บัลลิสตา / ห้องบน ปีนค้ำยัน" },
         { t: "i", s: "Rotten Crystal Sword + Dragoncrest Greatshield Talisman", d: "หีบที่ Lesser Crystalian 3 ตัวเฝ้าหลังราก / หีบบนระเบียงที่ Lesser Kindred of Rot เฝ้า" },
         { t: "i", s: "Miquellan Knight's Sword + ชุด Traveler", d: "หอระฆังขึ้นทางกิ่ง / ห้องดอกไม้แดงใหญ่ใต้บันไดใกล้ลิฟต์" },
-        { t: "b", s: "Erdtree Avatar → Lord's Rune", d: "ไม่บังคับ — หลังมันมี Numen's Rune และ Somber Ancient Dragon Smithing Stone บนทางเดิน" },
+        { t: "b", s: "Erdtree Avatar → Lord's Rune", d: "ไม่บังคับ ทางเข้า Inner Wall ฝั่งเหนือ — หลังมันมี Numen's Rune และ Somber Ancient Dragon Smithing Stone บนทางเดิน (wiki.gg ระบุว่า Lord's Rune ดรอปจาก Putrid Avatar แทน — Fextralife ระบุ Erdtree Avatar)" },
         { t: "b", s: "Putrid Avatar → Rotten Staff", d: "ไม่บังคับ ไม่เกิดใหม่" },
         { t: "i", s: "Marika's Soreseal", d: "หลังรูปปั้น Imp (Stonesword Key) ส่วนล่างสุด" },
         { t: "q", s: "Millicent: ล้ม Putrid Tree Spirit ที่ทะเลสาบเน่า → Golden Seed แล้วเลือกช่วยหรือสู้", d: "ถ้าช่วยเธอสู้พี่สาว 4 คน แล้วคุยกับเธอและโหลดใหม่ จะได้ Unalloyed Gold Needle" },

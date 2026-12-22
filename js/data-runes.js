@@ -718,7 +718,7 @@ window.ER_DATA = Object.assign(window.ER_DATA || {}, {
     ],
     "Elphael": [
      "ซอกตะวันออกเฉียงเหนือของตรอกชั้นล่าง",
-     "Erdtree Avatar ดรอปที่ทางเข้า Inner Wall"
+     "Erdtree Avatar ดรอปที่ทางเข้า Inner Wall (wiki.gg ระบุเป็น Putrid Avatar)"
     ]
    }
   },
