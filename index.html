@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Thai:wght@500;700&family=IBM+Plex+Sans+Thai:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css?v=20261222">
 </head>
 <body>
   <a class="skip" href="#main">ข้ามไปเนื้อหา</a>
@@ -34,6 +34,8 @@
     <a href="#builds">Build</a>
     <a href="#weapons">อาวุธ</a>
     <a href="#items">ไอเทม</a>
+    <a href="#materials">วัตถุดิบ</a>
+    <a href="#runes">รูน</a>
     <a href="#talismans">ทาลิสแมน</a>
     <a href="#spirits">Spirit Ash</a>
     <a href="#spells">เวทมนตร์</a>
@@ -115,6 +117,32 @@
       <div class="table-wrap"><table class="itable">
         <thead><tr><th>ไอเทม</th><th>ได้จาก</th><th>ใช้ทำอะไร</th></tr></thead>
         <tbody id="item-list"></tbody>
+      </table></div>
+    </section>
+
+    <section id="materials" class="block">
+      <h2>วัตถุดิบคราฟต์</h2>
+      <p class="note">ครบทุกชนิดทั้งเกมหลักและ DLC · ใช้ช่องค้นหาด้านบนหาชื่อวัตถุดิบหรือไอเทมที่อยากคราฟต์ได้</p>
+      <div class="filters" id="mat-filters">
+        <button type="button" data-mat="all" class="chip is-on">ทั้งหมด</button>
+        <button type="button" data-mat="base" class="chip">เกมหลัก</button>
+        <button type="button" data-mat="dlc" class="chip">DLC</button>
+      </div>
+      <div class="table-wrap"><table class="itable mtable">
+        <thead><tr><th>วัตถุดิบ</th><th>ได้จาก / จุดฟาร์ม</th><th>ใช้คราฟต์</th></tr></thead>
+        <tbody id="mat-list"></tbody>
+      </table></div>
+    </section>
+
+    <section id="runes" class="block">
+      <h2>Golden Rune และไอเทมรูน</h2>
+      <p class="note">ทุกชนิดพร้อมค่ารูน และทุกตำแหน่งที่ wiki ระบุ แยกตามภูมิภาค · แตะเพื่อดูตำแหน่ง</p>
+      <ul class="rune-tips" id="rune-tips"></ul>
+      <div class="runes" id="rune-list"></div>
+      <h3 class="col-title rune-farm-title">จุดฟาร์มรูนแนะนำ</h3>
+      <div class="table-wrap"><table class="itable">
+        <thead><tr><th>จุด</th><th>รูนต่อรอบ</th><th>หมายเหตุ</th></tr></thead>
+        <tbody id="rune-farm"></tbody>
       </table></div>
     </section>
 
@@ -207,21 +235,24 @@
     <p>รายละเอียดไอเทมรายพื้นที่เรียบเรียงจาก <a href="https://eldenring.wiki.fextralife.com/" rel="noopener">Elden Ring Wiki (Fextralife)</a></p>
   </footer>
 
-  <script src="js/data.js"></script>
-  <script src="js/data-gear.js"></script>
-  <script src="js/data-quests.js"></script>
-  <script src="js/data-walk-limgrave.js"></script>
-  <script src="js/data-walk-weeping-stormveil.js"></script>
-  <script src="js/data-walk-liurnia.js"></script>
-  <script src="js/data-walk-caelid.js"></script>
-  <script src="js/data-walk-altus.js"></script>
-  <script src="js/data-walk-underground.js"></script>
-  <script src="js/data-walk-leyndell.js"></script>
-  <script src="js/data-walk-endgame.js"></script>
-  <script src="js/data-walk-base.js"></script>
-  <script src="js/data-walk-dlc.js"></script>
-  <script src="js/data-builds.js"></script>
-  <script src="js/app.js"></script>
-  <script src="js/features.js"></script>
+  <script src="js/data.js?v=20261222"></script>
+  <script src="js/data-gear.js?v=20261222"></script>
+  <script src="js/data-quests.js?v=20261222"></script>
+  <script src="js/data-walk-limgrave.js?v=20261222"></script>
+  <script src="js/data-walk-weeping-stormveil.js?v=20261222"></script>
+  <script src="js/data-walk-liurnia.js?v=20261222"></script>
+  <script src="js/data-walk-caelid.js?v=20261222"></script>
+  <script src="js/data-walk-altus.js?v=20261222"></script>
+  <script src="js/data-walk-underground.js?v=20261222"></script>
+  <script src="js/data-walk-leyndell.js?v=20261222"></script>
+  <script src="js/data-walk-endgame.js?v=20261222"></script>
+  <script src="js/data-walk-base.js?v=20261222"></script>
+  <script src="js/data-walk-dlc.js?v=20261222"></script>
+  <script src="js/data-builds.js?v=20261222"></script>
+  <script src="js/data-materials.js?v=20261222"></script>
+  <script src="js/data-runes.js?v=20261222"></script>
+  <script src="js/app.js?v=20261222"></script>
+  <script src="js/features.js?v=20261222"></script>
+  <script src="js/features-items.js?v=20261222"></script>
 </body>
 </html>

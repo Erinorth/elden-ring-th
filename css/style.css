@@ -438,3 +438,17 @@ main { counter-reset: sec; }
 .planner-out .note { margin: 0.25rem 0 0; }
 .step-detail { display: block; color: var(--muted); font-size: 0.85rem; line-height: 1.55; margin-top: 0.1rem; }
 .foot a { color: var(--gold); }
+
+/* ---------- วัตถุดิบและรูน ---------- */
+.mtable td:nth-child(2) { width: 42%; }
+.mat-row.is-filtered { display: none; }
+.tag-dlc { display: inline-block; margin-left: 0.4rem; font-size: 0.7rem; color: var(--violet) !important; border: 1px solid var(--violet); border-radius: 3px; padding: 0 0.35rem; }
+.itable td strong + .tag-dlc { margin-left: 0; margin-top: 0.2rem; }
+.rune-tips { margin: 0 0 1.25rem; padding-left: 1.2rem; color: var(--muted); font-size: 0.92rem; }
+.rune-tips li::marker { color: var(--gold); }
+.runes { display: grid; gap: 0.6rem; margin-bottom: 2rem; }
+.rune-value { flex: none; font-weight: 600; color: var(--gold-hi); font-size: 0.9rem; }
+.rune-locs { display: grid; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); gap: 0.25rem 1.5rem; padding: 0 1.2rem 1rem; }
+.rune-region h4 { margin: 0.6rem 0 0.2rem; font-size: 0.8rem; letter-spacing: 0.05em; color: var(--gold); font-weight: 600; }
+.rune-region ul { margin: 0; padding-left: 1rem; font-size: 0.88rem; color: var(--muted); }
+.rune-farm-title { margin-top: 0.5rem; }

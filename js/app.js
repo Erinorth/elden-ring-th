@@ -302,14 +302,15 @@
     document.querySelectorAll(".weapon").forEach(function (n) {
       check(n, weaponFilter === "all" || n.getAttribute("data-wtype") === weaponFilter);
     });
+    document.querySelectorAll(".mat-row, .rune-item").forEach(function (n) { check(n, true); });
 
     // ระหว่างค้นหา ซ่อน section ที่ไม่มีผลลัพธ์ เพื่อให้หาเจอเร็ว
     document.querySelectorAll(".block").forEach(function (sec) {
       if (!q) { sec.hidden = false; return; }
-      var items = sec.querySelectorAll(".region, .boss, .weapon, .class-btn, .stat, .card, .controls li, .ending, .tips li, .dlc li, .fact, .itable tbody tr, .spells li, .quest, .chapter, .build");
+      var items = sec.querySelectorAll(".region, .boss, .weapon, .class-btn, .stat, .card, .controls li, .ending, .tips li, .dlc li, .fact, .itable tbody tr, .spells li, .quest, .chapter, .build, .mat-row, .rune-item");
       var hit = false;
       items.forEach(function (n) {
-        var isFiltered = n.classList.contains("region") || n.classList.contains("boss") || n.classList.contains("weapon");
+        var isFiltered = n.classList.contains("region") || n.classList.contains("boss") || n.classList.contains("weapon") || n.classList.contains("mat-row") || n.classList.contains("rune-item");
         if (isFiltered) { if (!n.hidden) hit = true; return; }
         var match = (n.getAttribute("data-search") || n.textContent).toLowerCase().indexOf(q) !== -1;
         if (match) hit = true;
