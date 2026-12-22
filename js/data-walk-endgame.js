@@ -44,7 +44,7 @@ window.ER_DATA = Object.assign(window.ER_DATA || {}, {
         { t: "q", s: "Millicent ข้าง Site of Grace Ancient Snow Valley Ruins", d: "คุยให้หมด แล้วเธอจะไป Elphael" },
         { t: "i", s: "Sacred Tear ×2", d: "Church of Repose และ First Church of Marika" },
         { t: "i", s: "Map (Mountaintops of the Giants, East)", d: "เลย Freezing Lake ทางใต้ของค่ายศัตรู ขี่ผ่านโซ่ไปแท่นบูชาฝั่งไกล" },
-        { t: "b", s: "Fire Giant → Remembrance of the Fire Giant", d: "Flame Peak — จาก Church of Repose ข้ามสะพานหินแคบไปหมอก" },
+        { t: "b", s: "Fire Giant → Remembrance of the Fire Giant", d: "Flame Peak — จาก Church of Repose ข้ามสะพานหินแคบไปหมอก — เรียก Alexander ได้จากป้ายในลาน (จำเป็นต่อเควสเขา)" },
         { t: "w", s: "อย่าเพิ่งเผา Erdtree ที่ Forge of the Giants จนกว่าจะเก็บของใน Leyndell และเดินเควสให้พร้อม", d: "จะถูกส่งไป Farum Azula — Roundtable Hold ถูกไฟไหม้, เควส Goldmask/Corhyn และ Nepheli อาจปิด" }
       ]
     },

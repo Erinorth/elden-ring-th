@@ -120,13 +120,14 @@ window.ER_DATA = Object.assign(window.ER_DATA || {}, {
         { t: "i", s: "Larval Tear", d: "สุสานตะวันออกของ Caria Manor หลังล้ม Loretta — แตะวิญญาณบนเก้าอี้ (เกี่ยวกับ Resurrection Painting)" },
         { t: "q", s: "Three Sisters: Ranni's Rise (กลางคืน) — เข้ารับใช้ Ranni", d: "พบ Blaidd และ War Counselor Iji ระหว่างเควส" },
         { t: "q", s: "Seluvis's Rise: Preceptor Seluvis", d: "รับ Seluvis's Potion — Memory Stone อยู่ในหีบบนยอดหอ" },
+        { t: "q", s: "ห้องใต้ดินตุ๊กตาลับ: ใส่ Sellen's Primal Glintstone ให้ร่างตุ๊กตาของ Sellen", d: "ตีพื้นลวงตาด้านขวาทางขึ้น Ranni's Rise — กำแพงลวงตาซ้ายของข้อความ Seluvis's puppet (เควส Sellen หลังล้ม Radahn)" },
         { t: "r", s: "Pidia, Carian Servant", d: "กระโดดลงหน้าผาฝั่งตะวันออกเฉียงใต้ของ Three Sisters ลงระเบียงโบสถ์ — ขาย Larval Tear, Ripple Blade, Ash of War: Carian Retaliation, Cookbook [7]" },
         { t: "w", s: "Glintstone Dragon Adula เดินวนที่ Three Sisters", d: "ฆ่าที่นี่ไม่ได้ — ไปสู้จริงหน้า Cathedral of Manus Celes ภายหลัง" },
         { t: "r", s: "Carian Study Hall", d: "ขึ้นลิฟต์จาก Site of Grace Study Hall Entrance" },
         { t: "i", s: "Carian Study Hall: Carian Glintstone Staff, Cerulean Seed Talisman", d: "ก่อนขึ้นลิฟต์ไปยอด / ศพบนคานที่สองที่สูงกว่า ขึ้นบันไดลิง" },
         { t: "b", s: "Preceptor Miriam → Magic Downpour", d: "ระหว่างทางขึ้นหอ — ปีนบันไดลิงขึ้นคานเพื่อหลบ" },
         { t: "w", s: "Study Hall กลับหัว และ Divine Tower of Liurnia ต้องใช้ Carian Inverted Statue จาก Ranni", d: "หลังมอบ Fingerslayer Blade — ในนั้นมี Preceptor Miriam (Lucidity), Stargazer Heirloom และ Cursemark of Death (เควส Fia)" },
-        { t: "q", s: "Iron Fist Alexander ติดอยู่ในพื้นทางใต้ของ Carian Study Hall", d: "ช่วงหลังของเควส Alexander — ตีโจมตีหนักช่วยเขาอีกครั้ง" },
+        { t: "q", s: "Iron Fist Alexander ติดอยู่ในหลุมทางใต้ของ Carian Study Hall", d: "เดินลงใต้จาก Artist's Shack — ใช้ Oil Pot ใส่เขาแล้วตีจากด้านหลัง ได้ Exalted Flesh" },
         { t: "r", s: "Testu's Rise: ฆ่าเต่าผี 3 ตัว", d: "(1) หน้าผาตะวันตกเฉียงเหนือของหอ (2) บนต้นไม้ทางตะวันออก ใช้ธนูยิงลง (3) ขอบหน้าผาตะวันออกเฉียงใต้ครึ่งทางลง" },
         { t: "i", s: "Testu's Rise: Memory Stone + Smithing Stone [2] ×3", d: "หีบบนยอดหอ / ศาลาที่มีกุ้งล้อมตะวันออกเฉียงใต้" }
       ]
@@ -150,6 +151,7 @@ window.ER_DATA = Object.assign(window.ER_DATA || {}, {
         { t: "w", s: "หอคอยเหนือของหมู่บ้าน: ชาวบ้าน 6 คนร่ายไฟคลั่ง (Madness)", d: "ฆ่าให้หมดหรือหลบลงชั้นล่าง — Festering Fingerprint Vyke อาจบุก" },
         { t: "i", s: "Converted Fringe Tower: Cannon of Haima + Gavel of Haima", d: "ตะวันออกของ Site of Grace Frenzied Flame Village Outskirts — ทำท่า Erudition หน้ารูปปั้นพร้อมสวม Glintstone Crown (Karolos/Lazuli/Olivinus/Twinsage/Witch's)" },
         { t: "i", s: "Sacred Tear ×2", d: "Bellum Church และ Church of Inhibition" },
+        { t: "i", s: "The Stormhawk King (Spirit Ash)", d: "Chapel of Anticipation — ใช้ Waygate ที่ The Four Belfries (Imbued Sword Key) — มอบให้ Nepheli" },
         { t: "i", s: "Jarburg: Smithing Stone [3] ×3, Ritual Pot, Cracked Pot ×3", d: "หลังคากระท่อมใกล้สุดหลังแท่นหินสุดท้าย / หลังคากระท่อมเหนือ / หลังกระท่อมแรก กระท่อมตะวันออกเฉียงเหนือ และข้างป้ายหลุมศพใหญ่ทางใต้" },
         { t: "q", s: "Jarburg: Jar Bairn และ Diallos", d: "เควสต่อเนื่อง — ต้องโหลดพื้นที่ใหม่หลายครั้ง จบแล้วได้ Companion Jar และของของ Diallos" },
         { t: "q", s: "Hyetta ที่ Bellum Church", d: "มอบ Shabriri Grape เพื่อเดินเควส" },

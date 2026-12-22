@@ -111,7 +111,7 @@ window.ER_DATA = Object.assign(window.ER_DATA || {}, {
         { t: "b", s: "Godrick the Grafted → Godrick's Great Rune + Remembrance of the Grafted", d: "เรียก Nepheli ที่ป้ายหน้าห้องบอส — อย่าบุกเข้าไปถ้าไม่เห็นช่องว่างชัด ๆ" },
         { t: "i", s: "Shabriri Grape", d: "ข้างวิญญาณที่กำลังสวดมนต์ ห้องใต้ดินฝั่งตะวันตกของห้องบัลลังก์ (บันไดลิงด้านซ้าย)" },
         { t: "r", s: "วาร์ปไป Roundtable Hold", d: "พบ Two Fingers, Enia (แลก Remembrance), Hewg ช่างตีเหล็ก, Fia, D, Rogier" },
-        { t: "i", s: "Arsenal Charm", d: "Nepheli มอบให้ที่ Roundtable Hold (ฝั่งตะวันออกเฉียงเหนือ ใกล้ห้องสมุด) หลังล้ม Godrick" },
+        { t: "i", s: "Arsenal Charm", d: "Nepheli ที่ Roundtable Hold (ห้องนอกห้องสมุด) หลังล้ม Godrick — คุยกับ Gideon แล้วพักที่ Site of Grace Godrick" },
         { t: "w", s: "คุยกับ Rogier ที่ Roundtable Hold ให้ครบก่อนเขาเสียชีวิต", d: "เควสของเขาเชื่อมกับ Ranni" },
         { t: "i", s: "สะพานสู่ Divine Tower of Limgrave: Boltdrake Talisman", d: "ศพพิงเสาซ้ายบนยอดบันได หลังซุ้มรูปปั้นเกราะ" },
         { t: "i", s: "Ash-of-War Scarab (หมวก) + Golem Greatbow (สุ่มดรอป)", d: "กระโดดลงหลังขอบสะพานก่อนถึง Waygate / จาก Golem ยิงธนูยักษ์บนสะพาน" },

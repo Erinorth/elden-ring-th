@@ -18,12 +18,16 @@ window.ER_DATA = Object.assign(window.ER_DATA || {}, {
       ]
     },
     {
-      id: "alexander", name: "Iron Fist Alexander", th: "อเล็กซานเดอร์ หมัดเหล็ก", reward: "Shard of Alexander",
+      id: "alexander", name: "Iron Fist Alexander", th: "อเล็กซานเดอร์ หมัดเหล็ก", reward: "Shard of Alexander + Alexander's Innards",
       steps: [
-        "พบนักรบโถติดอยู่ในพื้นที่ลิมเกรฟตอนเหนือ ตีโจมตีหนักช่วยดึงเขาออกมา",
-        "พบอีกครั้งที่ Redmane Castle ระหว่างเทศกาล Radahn เรียกเขามาช่วยสู้",
-        "พบเขาที่บ่อลาวาใน Mt. Gelmir และต่อมาที่ Jarburg (ลิวร์เนีย)",
-        "พบเขาที่ Crumbling Farum Azula และดวลกันเพื่อรับรางวัล"
+        "Stormhill ตอนเหนือ ตะวันตกของแม่น้ำ เหนือ Site of Grace Agheel Lake North: เลือก Help him out แล้วตีจากด้านหลังให้หลุด (ได้ Exalted Flesh)",
+        "Gael Tunnel ทางเข้าด้านหลัง: คุยกับเขา (ข้ามได้ถ้าเทศกาล Radahn เริ่มแล้ว)",
+        "Redmane Castle ระหว่างเทศกาล: เรียกเขาช่วยสู้ Radahn แล้วคุยให้หมดที่ Site of Grace Starscourge Radahn (Wailing Dunes)",
+        "Liurnia ทางใต้ของ Carian Study Hall (เดินลงใต้จาก Artist's Shack): ติดหลุมอีกครั้ง ใช้ Oil Pot แล้วตีจากด้านหลัง (ได้ Exalted Flesh)",
+        "Mt. Gelmir บ่อลาวาฝั่งตะวันตกใกล้ Seethewater Terminus (หลัง Magma Wyrm): คุยจากเสาหินในลาวาให้หมด",
+        "เรียกเขาช่วยสู้ Fire Giant (ป้ายเรียกในลาน) — ห้ามข้ามขั้น Gelmir และ Fire Giant ไม่เช่นนั้นจะไม่ไป Farum Azula",
+        "Crumbling Farum Azula (เลย Dragon Temple Lift ทางซุ้มซ้ายใกล้มังกรหลับ): ดวลกับเขา ชนะได้ Shard of Alexander + Alexander's Innards",
+        "ระวัง: ถ้าฆ่าเขาก่อนถึง Farum Azula จะได้แค่ Warrior Jar Shard"
       ]
     },
     {
@@ -40,12 +44,16 @@ window.ER_DATA = Object.assign(window.ER_DATA || {}, {
       ]
     },
     {
-      id: "sellen", name: "Sorceress Sellen", th: "แม่มดเซลเลน", reward: "เวทมนตร์ระดับสูง",
+      id: "sellen", name: "Sorceress Sellen", th: "แม่มดเซลเลน", reward: "Glintstone Kris + Shard Spiral (ช่วย Sellen) หรือ Witch's Glintstone Crown + Ancient Dragon Smithing Stone (ช่วย Jerren)",
       steps: [
-        "พบ Sellen ที่ชั้นใต้ดิน Waypoint Ruins (ลิมเกรฟ) ซื้อเวทจากเธอ",
-        "ตามหา Primeval Sorcerer Azur (Mt. Gelmir) และ Lusat (Sellia Hideaway) ตามคำขอ",
-        "เข้า Raya Lucaria Academy ไปหาร่างของเธอที่ Grand Library",
-        "เลือกข้าง Sellen หรือ Witch-Hunter Jerren ซึ่งมีผลต่อบทสรุปเควส"
+        "Waypoint Ruins (ลิมเกรฟ): ล้ม Mad Pumpkin Head ในห้องใต้ดิน แล้วรับเป็นศิษย์ของ Sellen",
+        "Mt. Gelmir เหนือ Hermit Village: หา Primeval Sorcerer Azur ได้ Comet Azur แล้วกลับไปบอก Sellen — รับกุญแจหินเวท",
+        "Sellia Hideaway (เคลิด): ใช้กุญแจที่ม่านอาคมก้นถ้ำ พบ Master Lusat ได้ Stars of Ruin แล้วกลับไปหา Sellen",
+        "หลังล้ม Radahn: คุยกับ Sellen แล้วไปพบเธอที่ Witchbane Ruins รับ Sellen's Primal Glintstone",
+        "Redmane Castle ห้องบัลลังก์: คุยกับ Witch-Hunter Jerren ให้หมด แล้วกลับไป Witchbane Ruins คุยกับ Jerren ที่ยืนข้างร่างของ Sellen",
+        "Three Sisters: ตีพื้นลวงตาด้านขวาทางขึ้น Ranni's Rise ลงห้องใต้ดินตุ๊กตา — ผ่านกำแพงลวงตาซ้ายของข้อความ Seluvis's puppet แล้วใส่ Sellen's Primal Glintstone ให้ร่างตุ๊กตา",
+        "ล้ม Rennala แล้วไปที่ Raya Lucaria Grand Library: เลือกสัญลักษณ์ทอง (ช่วย Sellen สู้ Jerren → ชุด Eccentric, Glintstone Kris, Shard Spiral) หรือสีแดง (ช่วย Jerren → Witch's Glintstone Crown, Sellen's Bell Bearing, Ancient Dragon Smithing Stone)",
+        "ระวัง: ห้ามตี Sellen ตอนถูกตรึงที่ Witchbane Ruins (แก้ได้ด้วยการไถ่โทษที่ Church of Vows)"
       ]
     },
     {
@@ -70,12 +78,16 @@ window.ER_DATA = Object.assign(window.ER_DATA || {}, {
       ]
     },
     {
-      id: "nepheli", name: "Nepheli Loux & Kenneth Haight", th: "เนเฟลี ลูซ์ และ เคนเน็ธ เฮท", reward: "Nepheli ขึ้นครองปราสาท Stormveil",
+      id: "nepheli", name: "Nepheli Loux & Kenneth Haight", th: "เนเฟลี ลูซ์ และ เคนเน็ธ เฮท", reward: "Arsenal Charm + Ancient Dragon Smithing Stone (Nepheli ครองปราสาท Stormveil)",
       steps: [
-        "พบ Nepheli ที่ห้องหน้าบอส Stormveil Castle ช่วยกันล้ม Godrick",
-        "ช่วย Kenneth Haight กวาดล้างศัตรูที่ Fort Haight (ลิมเกรฟตะวันออก)",
-        "หลังล้ม Godrick คุยกับ Kenneth ที่ห้องบัลลังก์ Stormveil แล้วบอก Nepheli ที่ Roundtable Hold",
-        "Nepheli ขึ้นเป็นเจ้าปราสาท ได้รางวัลจาก Kenneth"
+        "Kenneth Haight บนซากระหว่าง Mistwood Outskirts กับ Third Church of Marika: รับคำขอให้ยึด Fort Haight",
+        "Fort Haight: ล้ม Godrick Knight บนกำแพง (ได้ Ash of War: Bloody Slash) แล้วกลับไปหา Kenneth รับ Erdsteel Dagger",
+        "Stormveil Castle: คุยกับ Nepheli ให้หมด แล้วเรียกเธอช่วยสู้ Godrick",
+        "หลังล้ม Godrick: เธอย้ายไป Roundtable Hold — คุยกับ Gideon แล้วพักที่ Site of Grace Godrick รับ Arsenal Charm",
+        "มอบเถ้า The Stormhawk King (Chapel of Anticipation) ให้ Nepheli — ต้องทำก่อนล้ม Maliketh",
+        "ล้ม Morgott แล้วพักที่ Site of Grace Godrick ไปห้องบัลลังก์ Stormveil: Nepheli ขึ้นเป็นเจ้าลิมเกรฟ มอบ Ancient Dragon Smithing Stone",
+        "Gostoc ขาย Ancient Dragon Smithing Stone อีกก้อน (20,000 รูน) ถ้าเขายังมีชีวิต",
+        "ระวัง: ห้ามคุยกับ Melina ที่ Forge of the Giants ก่อนจบบทสนทนาเรื่อง Omenkiller ของ Nepheli / ห้ามฆ่า Gideon / Seluvis's Potion ทำให้เธอกลายเป็นหุ่น"
       ]
     },
     {
