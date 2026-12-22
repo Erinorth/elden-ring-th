@@ -176,9 +176,6 @@ window.ER_DATA = Object.assign(window.ER_DATA || {}, {
     "Weeping Peninsula": [
      "Giant Rat ใน Tombsward Cave"
     ],
-    "Ainsel River": [
-     "ข้างขอบ Uhl Palace Ruins ฝั่งใต้"
-    ],
     "Siofra River": [
      "ศพพิงเสาใน Nokron",
      "ศพข้างต้นไม้ Hallowhorn Grounds"
@@ -387,9 +384,8 @@ window.ER_DATA = Object.assign(window.ER_DATA || {}, {
      "ศพซ้ายมือหลังสู้ Malformed Star ×2"
     ],
     "Nokron · จาก walkthrough": [
-     "ทางไป Mimic Tear: ศพเลยบันไดก่อนประตูหมอก",
      "Night's Sacred Ground: ถนนตะวันออกเฉียงเหนือหลัง Site of Grace",
-     "Siofra Aqueduct: ศพบนทางเดินข้าง Golden Rune [13]"
+     "Siofra Aqueduct: ศพบนทางเดินใกล้จุด Golden Rune [13] (ปลายสะพานหัก)"
     ]
    }
   },
@@ -463,9 +459,6 @@ window.ER_DATA = Object.assign(window.ER_DATA || {}, {
      "บริเวณทรายทางออกตะวันออก (Eastern Exit)",
      "West Capital Rampart: หลังเคลียร์ Oracle Envoy",
      "หลังคาคอกม้า Roundtable Hold เก่า"
-    ],
-    "Farum Azula · จาก walkthrough": [
-     "ซากทางขวาของจุดเริ่มต้น"
     ]
    }
   },
@@ -504,7 +497,6 @@ window.ER_DATA = Object.assign(window.ER_DATA || {}, {
      "ศพใน Lake of Rot",
      "หลังโครงสร้างใหญ่ใน Grand Cloister",
      "ชั้นล่างทางเดินใต้ Grand Cloister",
-     "อุโมงค์ไป Nokstella ใกล้มดบิน 2 ตัว",
      "Nokstella: ชั้นบนระหว่างซุ้ม 2 อัน",
      "Nokstella: ชั้นบนใต้ซุ้ม",
      "Nokstella: ศพบนสะพาน",
@@ -551,9 +543,6 @@ window.ER_DATA = Object.assign(window.ER_DATA || {}, {
     "Shunning-Grounds · จาก walkthrough": [
      "ขึ้นบันไดเลยลิฟต์ ก่อนคันโยกทางลัด (ทางไป Leyndell Catacombs)",
      "เขาวงกตท่อ: ทางแยกเลี้ยวซ้ายแล้วตกลงรู"
-    ],
-    "Farum Azula · จาก walkthrough": [
-     "ทางเข้า Dragon Temple ด้านซ้าย"
     ]
    }
   },
@@ -600,14 +589,8 @@ window.ER_DATA = Object.assign(window.ER_DATA || {}, {
     "Elphael · จาก walkthrough": [
      "ศพในห้องแรกซ้ายมือหลังขึ้นบันได"
     ],
-    "Leyndell · จาก walkthrough": [
-     "หลังคา East Capital Rampart (ที่เดียวกับ Stonesword Key)"
-    ],
     "Farum Azula · จาก walkthrough": [
-     "ศพบนระเบียงกลางแจ้ง",
-     "ทางเข้า Dragon Temple ด้านขวา",
-     "ยอดบันไดหินใกล้วิหาร",
-     "พื้นที่ Dragon Temple Lift"
+     "ยอดบันไดหินใกล้วิหาร"
     ]
    }
   },
@@ -633,9 +616,6 @@ window.ER_DATA = Object.assign(window.ER_DATA || {}, {
     ],
     "Haligtree · จาก walkthrough": [
      "Haligtree Town: ศพบนขอบ ผ่านประตูใต้ของอาคาร"
-    ],
-    "Nokron · จาก walkthrough": [
-     "Siofra Aqueduct: ศพบนขอบทางเดิน"
     ]
    }
   },
@@ -826,9 +806,6 @@ window.ER_DATA = Object.assign(window.ER_DATA || {}, {
      "Shadow Keep: ห้องข้ามสะพาน ระวัง Black Knight ซ้าย",
      "Ancient Ruins of Rauh: Spiritspring ในถ้ำ มี Man-Fly เฝ้า",
      "Midra's Manse: ดึงคันโยก บันไดลิงห้องตะวันออก ศพห้อยคาน"
-    ],
-    "DLC · จาก walkthrough": [
-     "Shadow Keep: ห้องอาหาร Main Plaza หลัง Black Knight 3 ตัว ใกล้ซุ้มตะวันออก"
     ]
    }
   },
