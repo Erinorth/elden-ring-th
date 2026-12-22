@@ -401,7 +401,7 @@ window.ER_DATA = Object.assign(window.ER_DATA || {}, {
      "ศพระหว่างหินสองก้อน"
     ],
     "Leyndell": [
-     "ระหว่างพุ่มไม้ขวาของบันไดใหญ่",
+     "ระหว่างพุ่มไม้ขวาของบันไดใหญ่ (อาจเป็นจุดเดียวกับศพแรกบนบันไดถนนหลัก)",
      "ปลายตรอกที่ทหารเฝ้า",
      "ปลายตรอกข้างรูปปั้นแตก",
      "ซ้ายในท่อระบายน้ำใกล้หนู",
@@ -422,7 +422,7 @@ window.ER_DATA = Object.assign(window.ER_DATA || {}, {
    "locs": {
     "Leyndell": [
      "ล้อรถม้าข้างถนนหลัก",
-     "ศพบนลาน",
+     "ศพบนลาน / แขวนรั้วระเบียงทางออกท่อระบายน้ำ",
      "โบสถ์ใหญ่ที่มีรูปปั้น ศพใกล้ทางออกซ้าย",
      "ศพที่หมา 2 ตัวกำลังกิน",
      "ก้นหลุมรากไม้ลึกใน Sealed Tunnel"
@@ -455,7 +455,6 @@ window.ER_DATA = Object.assign(window.ER_DATA || {}, {
     "Leyndell · จาก walkthrough": [
      "หลังคา East Capital Rampart (ทาง Imp) ×2",
      "Lower Capital: หลัง Putrid Corpse 3 ตัว",
-     "ศพแขวนรั้วระเบียงทางออกท่อระบายน้ำ",
      "บริเวณทรายทางออกตะวันออก (Eastern Exit)",
      "West Capital Rampart: หลังเคลียร์ Oracle Envoy",
      "หลังคาคอกม้า Roundtable Hold เก่า"
