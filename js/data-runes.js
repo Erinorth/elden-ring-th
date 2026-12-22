@@ -35,13 +35,11 @@ window.ER_DATA = Object.assign(window.ER_DATA || {}, {
      "โลงหินตะวันออกเฉียงเหนือของลิมเกรฟ ×5",
      "ศพ 1 ใน 3 ที่ทางเข้า Stormveil",
      "ศพข้าง Martyr Effigy นอก Stormveil",
-     "กองศพใน Stormveil",
      "ศพบนทางลาดใน Stormveil",
      "โซนโทรลล์ Stormhill ข้าง Strength-knot Crystal Tear",
      "ข้าง Alexander",
      "กองศพข้างห้อง Grafted Scion",
      "ลาน Exile Soldier ใกล้ Liftside Chamber",
-     "ข้าง Site of Grace Stormveil Main Gate",
      "โลงหินบนเนินเหนือ Warmaster's Shack"
     ],
     "Liurnia": [
@@ -221,14 +219,11 @@ window.ER_DATA = Object.assign(window.ER_DATA || {}, {
      "โลงหิน Liurnia ตะวันตก ×2",
      "โลงหิน Liurnia เหนือ",
      "โลงหิน Liurnia ตะวันออกเฉียงเหนือ",
-     "ศพบนหลังคา Raya Lucaria",
      "ลานและสวน Raya Lucaria ×3",
      "อุโมงค์และระเบียงชั้น 2 Raya Lucaria ×2",
      "โบสถ์ Academy Gate Town",
      "ศพในลาน Caria Manor",
-     "ศพในบริเวณ Caria Manor",
-     "ระเบียงหอ Carian Study Hall",
-     "ศพรอบกองไฟ Highway Lookout Tower"
+     "ระเบียงหอ Carian Study Hall"
     ],
     "Leyndell": [
      "ข้างหินใหญ่ทางเหนือสุด"
@@ -310,13 +305,13 @@ window.ER_DATA = Object.assign(window.ER_DATA || {}, {
      "สุสานทางใต้ของ Lenne's Rise"
     ],
     "Limgrave": [
-     "ศพใน Stillwater Cave",
      "หลุมศพเหนือ Mistwood"
     ],
     "Liurnia": [
      "ยิงบอลลูนในพื้นที่น้ำท่วม",
      "สุสาน Jarburg",
-     "Liurnia Highway North ข้างหุ่น Troll Knight"
+     "Liurnia Highway North ข้างหุ่น Troll Knight",
+     "ศพใน Stillwater Cave"
     ],
     "Weeping Peninsula": [
      "Chanting Winged Dame บนผาใต้ Minor Erdtree"
@@ -364,7 +359,6 @@ window.ER_DATA = Object.assign(window.ER_DATA || {}, {
      "Cave of the Forlorn กระโดดลงจาก Site of Grace"
     ],
     "Siofra River": [
-     "หลังกำแพงบนแท่น",
      "ศพใกล้บอส Mimic Tear",
      "ศพข้าง Stake of Marika"
     ],
@@ -531,7 +525,6 @@ window.ER_DATA = Object.assign(window.ER_DATA || {}, {
      "ทางเหนือของ Site of Grace Consecrated Snowfield"
     ],
     "Farum Azula": [
-     "ทางซ้ายหลัง Site of Grace Dragon Temple",
      "เลยซุ้ม Dragon Temple เลี้ยวซ้าย ข้างเสาถล่ม",
      "ขอบเหนือ Dragon Temple หลัง Godskin Duo"
     ],
