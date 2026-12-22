@@ -55,7 +55,7 @@ window.ER_DATA = Object.assign(window.ER_DATA || {}, {
         { t: "i", s: "Gravity Well + Somber Smithing Stone [3] ×2", d: "แท่นหิน (Monolith) ข้างลิฟต์หมุน — ศัตรูที่เฝ้าดรอปเวท" },
         { t: "w", s: "ลิฟต์ชั้นล่าง: Abductor Virgin (Iron Virgin) — ถ้าโดนจับจะถูกส่งไป Volcano Manor", d: "ศพใกล้ ๆ มี Longtail Cat Talisman + Smithing Stone [5]" },
         { t: "i", s: "Lost Ashes of War + Avionette Soldier Ashes", d: "หน้าอาคารเล็กที่กระโดดข้ามคริสตัลไป / กลุ่ม Avionette Soldier 2 ตัว (ลงลิฟต์จากลิฟต์หมุน)" },
-        { t: "i", s: "หลังคา: Full Moon Crossbow, Smithing Stone [4], Imbued Sword Key, Smithing Stone [3] ×2", d: "หอระฆังบนยอดบันไดลิง / ศพบนหลังคาข้างหอระฆัง / ศพในหอซ้ายหลังบันไดลิง / แท่นที่ต้องกระโดดข้าม" },
+        { t: "i", s: "หลังคา: Full Moon Crossbow, Smithing Stone [4], Imbued Sword Key, Smithing Stone [3] ×2", d: "หอระฆังบนยอดบันไดลิง / ศพบนหลังคาข้างหอระฆัง / ศพในหอซ้ายหลังบันไดลิง ฝั่งตะวันออกของหลังคา / แท่นที่ต้องกระโดดข้าม" },
         { t: "i", s: "หลังคา: Lazuli Glintstone Crown + Somber Smithing Stone [4]", d: "Crystallized Crab ในชั้นหอพัง / ศพในห้องเล็กที่มีปู หลังคาชั้นล่าง" },
         { t: "i", s: "Academy Glintstone Key อันที่ 2", d: "ศพบนโคมระย้าเพดาน Church of the Cuckoo (ผ่านหลังคาและหน้าต่างโค้ง)" },
         { t: "i", s: "โบสถ์ชั้นบน: Shattering Crystal, Azur's Glintstone Staff, Twinsage Glintstone Crown", d: "ศพพิงผนังตะวันตกเฉียงเหนือ / ห้องหลัง High Page / Crystallized Crab บนนั่งร้านระเบียงตะวันออก" },
@@ -80,7 +80,8 @@ window.ER_DATA = Object.assign(window.ER_DATA || {}, {
       id: "v04", title: "ลิวร์เนีย 4: ฝั่งตะวันตก", lv: "40–55", part: "base",
       steps: [
         { t: "i", s: "Map (Liurnia, West)", d: "หน้าแท่นหินกลางทุ่งโล่ง ตะวันออกเฉียงเหนือของ Site of Grace Northern Liurnia Lake Shore" },
-        { t: "i", s: "The Four Belfries: Imbued Sword Key", d: "หีบในหอระฆังลูกที่ 4 — เนินหอระฆัง 4 หอกลางผืนดินฝั่งตะวันตก ตามถนนหลักขึ้นเหนือแล้วแยกไปตะวันออกที่ Site of Grace Foot of the Four Belfries (มี Troll Spirit Knight) — แต่ละ Waygate ต้องใช้กุญแจ 1 ดอก" },
+        { t: "i", s: "The Four Belfries: Imbued Sword Key", d: "หีบหน้าหอระฆังลูกที่ 4 บนยอดเนิน — เนินหอระฆัง 4 หอกลางผืนดินฝั่งตะวันตก ตามถนนหลักขึ้นเหนือแล้วแยกไปตะวันออกที่ Site of Grace Foot of the Four Belfries (มี Troll Spirit Knight)" },
+        { t: "w", s: "Imbued Sword Key หายไปเมื่อใช้ — เกมหลักมีแค่ 3 ดอก", d: "The Four Belfries, หลังคา Raya Lucaria และ Sellia — เลือกให้ดีว่าจะเปิด Waygate ไหน (หอระฆังลูกที่ 2 = Chapel of Anticipation สำหรับเควส Nepheli)" },
         { t: "b", s: "Chapel of Anticipation: Grafted Scion", d: "ใช้ Imbued Sword Key ที่รูปปั้น Imp ของหอระฆังลูกที่ 2 (Precipice of Anticipation) — ต้องล้มเพื่อเปิดหมอกทอง" },
         { t: "i", s: "The Stormhawk King (ไอเทมสำคัญ)", d: "ข้ามสะพานจากลาน Grafted Scion ขึ้นบันได ผ่านประตูขวาของประตูโบสถ์ — บนยอดบันไดตรงข้ามซุ้มประตูชั้น 2 — มอบให้ Nepheli" },
         { t: "i", s: "Chapel of Anticipation: Stormhawk Deenh + Lord of Blood's Favor", d: "หีบบนแท่นไม้เหนือโถงกลาง (มาครั้งที่ 2 เท่านั้น) / จากร่างหญิงสาวในโบสถ์ (ใช้ในเควส White Mask Varré)" },
