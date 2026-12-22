@@ -80,6 +80,10 @@ window.ER_DATA = Object.assign(window.ER_DATA || {}, {
       id: "v04", title: "ลิวร์เนีย 4: ฝั่งตะวันตก", lv: "40–55", part: "base",
       steps: [
         { t: "i", s: "Map (Liurnia, West)", d: "หน้าแท่นหินกลางทุ่งโล่ง ตะวันออกเฉียงเหนือของ Site of Grace Northern Liurnia Lake Shore" },
+        { t: "i", s: "The Four Belfries: Imbued Sword Key", d: "หีบในหอระฆังลูกที่ 4 — เนินหอระฆัง 4 หอกลางผืนดินฝั่งตะวันตก ตามถนนหลักขึ้นเหนือแล้วแยกไปตะวันออกที่ Site of Grace Foot of the Four Belfries (มี Troll Spirit Knight) — แต่ละ Waygate ต้องใช้กุญแจ 1 ดอก" },
+        { t: "b", s: "Chapel of Anticipation: Grafted Scion", d: "ใช้ Imbued Sword Key ที่รูปปั้น Imp ของหอระฆังลูกที่ 2 (Precipice of Anticipation) — ต้องล้มเพื่อเปิดหมอกทอง" },
+        { t: "i", s: "The Stormhawk King (ไอเทมสำคัญ)", d: "ข้ามสะพานจากลาน Grafted Scion ขึ้นบันได ผ่านประตูขวาของประตูโบสถ์ — บนยอดบันไดตรงข้ามซุ้มประตูชั้น 2 — มอบให้ Nepheli" },
+        { t: "i", s: "Chapel of Anticipation: Stormhawk Deenh + Lord of Blood's Favor", d: "หีบบนแท่นไม้เหนือโถงกลาง (มาครั้งที่ 2 เท่านั้น) / จากร่างหญิงสาวในโบสถ์ (ใช้ในเควส White Mask Varré)" },
         { t: "b", s: "Cuckoo's Evergaol: Bols, Carian Knight → Greatblade Phalanx", d: "ถนนหลักฝั่งตะวันตก เหนือ Minor Erdtree (Liurnia Southwest) — ไม่ต้องใช้กุญแจ" },
         { t: "b", s: "Erdtree Avatar → Cerulean Crystal Tear + Ruptured Crystal Tear", d: "หน้า Minor Erdtree (Liurnia Southwest) — จาก Site of Grace Converted Tower ไปตะวันตกเฉียงเหนือ" },
         { t: "i", s: "Converted Tower: Cuckoo Glintstone, Memory Stone", d: "ในทางเข้าหอ / หีบห้องบนยอด — ต้องทำท่า Erudition หน้ารูปปั้น (ได้จาก Thops) หรือขี่ม้ากระโดดขึ้นระเบียง" },
@@ -151,7 +155,6 @@ window.ER_DATA = Object.assign(window.ER_DATA || {}, {
         { t: "w", s: "หอคอยเหนือของหมู่บ้าน: ชาวบ้าน 6 คนร่ายไฟคลั่ง (Madness)", d: "ฆ่าให้หมดหรือหลบลงชั้นล่าง — Festering Fingerprint Vyke อาจบุก" },
         { t: "i", s: "Converted Fringe Tower: Cannon of Haima + Gavel of Haima", d: "ตะวันออกของ Site of Grace Frenzied Flame Village Outskirts — ทำท่า Erudition หน้ารูปปั้นพร้อมสวม Glintstone Crown (Karolos/Lazuli/Olivinus/Twinsage/Witch's)" },
         { t: "i", s: "Sacred Tear ×2", d: "Bellum Church และ Church of Inhibition" },
-        { t: "i", s: "The Stormhawk King (Spirit Ash)", d: "Chapel of Anticipation — ใช้ Waygate ที่ The Four Belfries (Imbued Sword Key) — มอบให้ Nepheli" },
         { t: "i", s: "Jarburg: Smithing Stone [3] ×3, Ritual Pot, Cracked Pot ×3", d: "หลังคากระท่อมใกล้สุดหลังแท่นหินสุดท้าย / หลังคากระท่อมเหนือ / หลังกระท่อมแรก กระท่อมตะวันออกเฉียงเหนือ และข้างป้ายหลุมศพใหญ่ทางใต้" },
         { t: "q", s: "Jarburg: Jar Bairn และ Diallos", d: "เควสต่อเนื่อง — ต้องโหลดพื้นที่ใหม่หลายครั้ง จบแล้วได้ Companion Jar และของของ Diallos" },
         { t: "q", s: "Hyetta ที่ Bellum Church", d: "มอบ Shabriri Grape เพื่อเดินเควส" },

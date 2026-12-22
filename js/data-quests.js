@@ -84,7 +84,7 @@ window.ER_DATA = Object.assign(window.ER_DATA || {}, {
         "Fort Haight: ล้ม Godrick Knight บนกำแพง (ได้ Ash of War: Bloody Slash) แล้วกลับไปหา Kenneth รับ Erdsteel Dagger",
         "Stormveil Castle: คุยกับ Nepheli ให้หมด แล้วเรียกเธอช่วยสู้ Godrick",
         "หลังล้ม Godrick: เธอย้ายไป Roundtable Hold — คุยกับ Gideon แล้วพักที่ Site of Grace Godrick รับ Arsenal Charm",
-        "มอบเถ้า The Stormhawk King (Chapel of Anticipation) ให้ Nepheli — ต้องทำก่อนล้ม Maliketh",
+        "มอบ The Stormhawk King ให้ Nepheli — ได้จาก Chapel of Anticipation (Waygate หอระฆังลูกที่ 2 ของ The Four Belfries ใช้ Imbued Sword Key แล้วล้ม Grafted Scion) — ต้องทำก่อนล้ม Maliketh",
         "ล้ม Morgott แล้วพักที่ Site of Grace Godrick ไปห้องบัลลังก์ Stormveil: Nepheli ขึ้นเป็นเจ้าลิมเกรฟ มอบ Ancient Dragon Smithing Stone",
         "Gostoc ขาย Ancient Dragon Smithing Stone อีกก้อน (20,000 รูน) ถ้าเขายังมีชีวิต",
         "ระวัง: ห้ามคุยกับ Melina ที่ Forge of the Giants ก่อนจบบทสนทนาเรื่อง Omenkiller ของ Nepheli / ห้ามฆ่า Gideon / Seluvis's Potion ทำให้เธอกลายเป็นหุ่น"
