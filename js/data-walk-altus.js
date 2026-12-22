@@ -47,7 +47,7 @@ window.ER_DATA = Object.assign(window.ER_DATA || {}, {
         { t: "i", s: "Celebrant's Skull + Golden Seed", d: "ขอบหน้าผาแคบทางเหนือของหมู่บ้าน / ใต้ต้นไม้เรืองแสงตะวันตกเฉียงใต้ของ Site of Grace Windmill Village" },
         { t: "b", s: "Godskin Apostle → Godskin Peeler + Scouring Black Flame", d: "บนยอดทาง (Windmill Heights)" },
         { t: "w", s: "Fire's Deadly Sin: ต้องเคยเห็น Flightless Bird Painting ใน Leyndell ก่อน", d: "วิญญาณนั่งหลังบ้านริมหน้าผาทางใต้ของหมู่บ้าน" },
-        { t: "i", s: "Golden Seed", d: "ใต้ต้นไม้เรืองแสงตะวันออกเฉียงใต้ของ Windmill Village บนถนนไปเมืองหลวง" },
+        { t: "i", s: "Golden Seed", d: "ใต้ต้นไม้เรืองแสงเมื่อออกจากช่องแคบทางเหนือของ Seethewater River ระหว่างทางไป Mt. Gelmir" },
         { t: "r", s: "Sainted Hero's Grave (แนะนำ Stonesword Key 2 อัน)", d: "ตะวันตกของ Rampartside Path — ศัตรูมืดต้องล่อเข้าวงแสงจึงจะโดนดาเมจ" },
         { t: "i", s: "Sainted Hero's Grave: Crimson Seed Talisman, Dragoncrest Shield Talisman +1, Leyndell Soldier Ashes", d: "ห้องหลังประตูแรก (Wraith Caller เฝ้า) / หลังหมอกขาวใต้บันได / มุมตรงข้ามทางเข้าห้องเสาทราย (เดินขอบ พื้นกลางถล่ม)" },
         { t: "b", s: "Ancient Hero of Zamor → Ancient Dragon Knight Kristoff Ashes", d: "ต้องล้ม Grave Warden Duelist ก่อนเพื่อเปิดประตู — Black Knife ดรอปจาก Assassin ที่ทางเข้า" },

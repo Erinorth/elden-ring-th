@@ -39,7 +39,7 @@ window.ER_DATA = Object.assign(window.ER_DATA || {}, {
         { t: "i", s: "Lower Capital: Black Bow, Guilty Hood, Lost Ashes of War", d: "ศพบนหลังคาใกล้สุสาน / ศพปลายท่อระบายน้ำ / ทางตันในท่อ (Fingercreeper เกาะผนัง)" },
         { t: "i", s: "Lower Capital Church: ชุด Lionel + Deathbed Dress", d: "บนเตียงในโบสถ์ — Omensmirk Mask จาก Lesser Omenkiller ใกล้โบสถ์" },
         { t: "i", s: "ห้องแปดเหลี่ยม: Perfume Bottle + Seedbed Curse", d: "หีบบนยอดบันไดลิง / บันไดวนด้านบน" },
-        { t: "i", s: "Flamedrake Talisman +1 + Ash of War: Thunderbolt", d: "ซุ้มซ้ายห้องอภิปรายชั้นบน (หลังดึงคันโยก) / Teardrop Scarab ในพื้นที่ใต้ดิน" },
+        { t: "i", s: "Flamedrake Talisman +1", d: "ซุ้มซ้ายห้องอภิปรายชั้นบน (หลังดึงคันโยก) — Ash of War: Thunderbolt อยู่ใน Subterranean Shunning-Grounds" },
         { t: "i", s: "West Capital Rampart: Cane Sword + Golden Seed", d: "ศพบนบันไดลวดลายทางใต้ / ต้นไม้เรืองแสงข้าง Valiant Gargoyle" },
         { t: "b", s: "Valiant Gargoyle → Gargoyle's Halberd", d: "West Capital Rampart (ไม่เกิดใหม่)" },
         { t: "i", s: "Roundtable Hold เก่า: Sanctified Whetblade, Coded Sword, Two Fingers' Prayerbook, ท่าทาง By My Sword", d: "คลังอาวุธหลังประตูโค้ง / ห้องที่ Two Fingers เคยอยู่ / ห้องอาหาร / ห้องนอนในคลังอาวุธ" },
