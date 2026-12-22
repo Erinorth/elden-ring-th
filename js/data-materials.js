@@ -92,7 +92,7 @@ window.ER_DATA = Object.assign(window.ER_DATA || {}, {
     { dlc: 1, n: "Toxic Mossling", w: "หนองน้ำในดินแดนแห่งเงา / ซื้อจาก Thiollier (2,000 รูน)", u: "Hefty Poison Pot" },
     { dlc: 1, n: "Scarlet Bud", w: "ถ้ำเน่าหลัง Site of Grace Church of the Bud Main Entrance", u: "Hefty Rot Pot" },
     { dlc: 1, n: "Sanguine Amaryllis", w: "Prospect Town, บ่อตะวันตกของ Taylew's Ruined Forge, ห้อง Bloodfiend ก่อน Rivermouth Cave / ซื้อจาก Moore", u: "Hefty Fly Pot" },
-    { dlc: 1, n: "Frozen Maggot", w: "Bonny Gaol / ฟาร์มที่ Belurat Gaol และ Bonny Gaol", u: "Hefty Freezing Pot" },
+    { dlc: 1, n: "Frozen Maggot", w: "Bonny Gaol และ Belurat Gaol (จุดฟาร์มที่ดีที่สุดทั้งสองที่)", u: "Hefty Freezing Pot" },
     { dlc: 1, n: "Deep-Purple Lily", w: "ทุ่งดอกไม้ Cerulean Coast, ถ้ำใกล้ Ellac River Cave, Stone Coffin Fissure", u: "Eternal Sleep Grease, Eternal Sleep Pot" },
     { dlc: 1, n: "Nectarblood Burgeon", w: "Stone Coffin Fissure (หลายจุด), Bloodfiend ใกล้ Fissure Cross (หายาก)", u: "Lulling Branch" },
     { dlc: 1, n: "Winter-Lantern Fly", w: "Abyssal Woods, ศัตรูใน Midra's Manse", u: "Frenzied Flame Pot, Roped/Hefty Frenzied Flame Pot" },
